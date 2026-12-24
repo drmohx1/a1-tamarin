@@ -431,7 +431,43 @@
     "sample": "Ich heiße Omar. Ich wohne in Berlin. Man schreibt das so: O-M-A-R.",
     "sol_ar": "استخدم Ich heiße للاسم، و Ich wohne in للسكن، وانطق كل حرف باسمه عند التهجئة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Wie schreibt man das?",
+   "audio": "a1-01.mp3",
+   "questions": [
+    {
+     "q": "ما اسم المرأة الأولى؟",
+     "options": [
+      "سارة",
+      "ناصر",
+      "لينا",
+      "هناء"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "كيف تُكتب العائلة؟",
+     "options": [
+      "N-A-S-E-R",
+      "N-A-S-S-E-R",
+      "N-A-S-R-A",
+      "N-A-S-S-E"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا سأل الرجل في البداية؟",
+     "options": [
+      "عن العمر",
+      "عن الاسم",
+      "عن العنوان",
+      "عن العمل"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 2,
@@ -767,7 +803,43 @@
     "sample": "Ich bin neunzehn Jahre alt. Meine Hausnummer ist acht. Meine Telefonnummer ist null eins sieben zwei fünf.",
     "sol_ar": "يمكن قراءة رقم الهاتف رقماً رقماً."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Im Supermarkt",
+   "audio": "a1-02.mp3",
+   "questions": [
+    {
+     "q": "كم سعر الخبز؟",
+     "options": [
+      "٢ يورو",
+      "٣ يورو",
+      "٥ يورو",
+      "١٠ يورو"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا اشترى الرجل؟",
+     "options": [
+      "خبزاً وحليباً",
+      "جبنة وزبدة",
+      "ماءً وخبزاً",
+      "حليباً فقط"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "كم أعطى الكاشير؟",
+     "options": [
+      "خمسة يورو",
+      "عشرة يورو",
+      "ثلاثة يورو",
+      "سبعة يورو"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 3,
@@ -1016,7 +1088,43 @@
     "sample": "Hallo! Ich heiße Nour. Ich komme aus dem Libanon. Ich wohne in Bremen. Ich spreche Arabisch und Englisch. Tschüss!",
     "sol_ar": "بعض أسماء البلدان تأخذ أداة، مثل: aus dem Libanon و aus dem Irak."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich heiße Omar",
+   "audio": "a1-03.mp3",
+   "questions": [
+    {
+     "q": "من أين يأتي عمر؟",
+     "options": [
+      "من مصر",
+      "من سوريا",
+      "من ألمانيا",
+      "من لبنان"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "أين يسكن؟",
+     "options": [
+      "في برلين",
+      "في ميونخ",
+      "في هامبورغ",
+      "في فيينا"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا يتكلم؟",
+     "options": [
+      "الألمانية فقط",
+      "العربية والألمانية",
+      "الإنجليزية",
+      "العربية فقط"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 4,
@@ -1288,7 +1396,43 @@
     "sample": "Ich bin Sara. Ich bin 20 Jahre alt. Ich habe zwei Brüder. Wir haben einen Hund.",
     "sol_ar": "استخدم sein للتعريف والعمر، و haben للملكية."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Das ist Lena",
+   "audio": "a1-04.mp3",
+   "questions": [
+    {
+     "q": "ما عمل لينا؟",
+     "options": [
+      "طبيبة",
+      "معلمة",
+      "طالبة",
+      "بائعة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "كم طفلاً عندها؟",
+     "options": [
+      "واحد",
+      "اثنان",
+      "ثلاثة",
+      "أربعة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "من أين يأتي زوجها؟",
+     "options": [
+      "من ألمانيا",
+      "من إنجلترا",
+      "من سوريا",
+      "من فرنسا"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 5,
@@ -1587,7 +1731,43 @@
     "sample": "Ich wohne in Essen. Ich arbeite in einem Supermarkt. Am Abend koche ich. Dann höre ich Musik.",
     "sol_ar": "ضع الفعل المصرَّف في الموقع الثاني."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Mein Tag",
+   "audio": "a1-05.mp3",
+   "questions": [
+    {
+     "q": "أين يعمل؟",
+     "options": [
+      "في مكتب",
+      "في مدرسة",
+      "في مطعم",
+      "في متجر"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا يفعل صباحاً؟",
+     "options": [
+      "يطبخ",
+      "يتعلم الألمانية",
+      "يشتري",
+      "يسمع الموسيقى"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يفعل في نهاية الأسبوع؟",
+     "options": [
+      "يعمل",
+      "يتعلم",
+      "يشتري حاجاته",
+      "يسافر"
+     ],
+     "answer": 2
+    }
+   ]
+  }
  },
  {
   "unit": 6,
@@ -1945,7 +2125,43 @@
     "sample": "Mein Freund spricht drei Sprachen. Er liest gern. Er fährt oft Fahrrad. Am Sonntag schläft er lange.",
     "sol_ar": "انتبه إلى تغيّر حرف الجذر مع er."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich esse gern Fisch",
+   "audio": "a1-06.mp3",
+   "questions": [
+    {
+     "q": "ماذا يأكل المتحدث؟",
+     "options": [
+      "لحماً",
+      "سمكاً",
+      "خضاراً",
+      "بيضاً"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يشرب أخوه؟",
+     "options": [
+      "قهوة",
+      "شاياً",
+      "حليباً",
+      "ماءً"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "إلى أين يذهبون يوم الأحد؟",
+     "options": [
+      "إلى العمل",
+      "إلى السوق",
+      "إلى والديهم",
+      "إلى المطعم"
+     ],
+     "answer": 2
+    }
+   ]
+  }
  },
  {
   "unit": 7,
@@ -2242,7 +2458,43 @@
     "sample": "Das ist mein Klassenzimmer. Die Tür ist braun. Die Fenster sind groß. Das ist kein Bett, das ist ein Tisch.",
     "sol_ar": "انتبه إلى أداة كل اسم وإلى صيغة الجمع."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Mein Zimmer",
+   "audio": "a1-07.mp3",
+   "questions": [
+    {
+     "q": "أين الطاولة؟",
+     "options": [
+      "عند النافذة",
+      "عند الباب",
+      "على السرير",
+      "في الخزانة"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "كم وسادة على السرير؟",
+     "options": [
+      "واحدة",
+      "اثنتان",
+      "ثلاث",
+      "أربع"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا على الحائط؟",
+     "options": [
+      "ساعة",
+      "صورة",
+      "مرآة",
+      "خريطة"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 8,
@@ -2512,7 +2764,43 @@
     "sample": "Ich rauche nicht. Ich bin nicht verheiratet. Ich habe keine Katze. Ich bin kein Kind.",
     "sol_ar": "ننفي الفعل والصفة بـ nicht، والاسم النكرة بـ kein أو keine."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Das ist kein Fenster",
+   "audio": "a1-08.mp3",
+   "questions": [
+    {
+     "q": "ما الشيء الأول؟",
+     "options": [
+      "نافذة",
+      "باب",
+      "طاولة",
+      "كرسي"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "هل الطاولة جديدة؟",
+     "options": [
+      "نعم",
+      "لا، لكنها ثابتة",
+      "لا، وهي مكسورة",
+      "لا أعرف"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "كيف حال المصباح؟",
+     "options": [
+      "مكسور",
+      "جديد",
+      "قديم فقط",
+      "غير موجود"
+     ],
+     "answer": 2
+    }
+   ]
+  }
  },
  {
   "unit": 9,
@@ -2816,7 +3104,43 @@
     "sample": "Ich brauche einen Stift und ein Heft. Ich suche meinen Rucksack. Ich habe kein Lineal. Ich kaufe eine Flasche Wasser.",
     "sol_ar": "انتبه إلى einen و meinen مع المذكر."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich brauche meinen Kuli",
+   "audio": "a1-09.mp3",
+   "questions": [
+    {
+     "q": "ماذا يبحث عنه أولاً؟",
+     "options": [
+      "قلمه",
+      "نظارته",
+      "كتابه",
+      "حقيبته"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ما لون القلم؟",
+     "options": [
+      "أحمر",
+      "أزرق",
+      "أسود",
+      "أخضر"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "أين نظارة المتحدث؟",
+     "options": [
+      "في المطبخ على الثلاجة",
+      "على الطاولة",
+      "في الحقيبة",
+      "على السرير"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 10,
@@ -3122,7 +3446,43 @@
     "sample": "Wie heißt du? Woher kommst du? Wo wohnst du? Was machst du gern? Spielst du Fußball?",
     "sol_ar": "انتبه إلى موضع الفعل في نوعي السؤال."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Fragen im Kurs",
+   "audio": "a1-10.mp3",
+   "questions": [
+    {
+     "q": "من أين يأتي الطالب؟",
+     "options": [
+      "من تونس",
+      "من مصر",
+      "من بريمن",
+      "من فرنسا"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "كم لغة يتكلم؟",
+     "options": [
+      "واحدة",
+      "اثنتين",
+      "ثلاثاً",
+      "أربعاً"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "كم عمره؟",
+     "options": [
+      "٢٠",
+      "٢٥",
+      "٣٠",
+      "٣٥"
+     ],
+     "answer": 2
+    }
+   ]
+  }
  },
  {
   "unit": 11,
@@ -3403,7 +3763,43 @@
     "sample": "Ich kann Arabisch sprechen. Ich muss am Montag arbeiten. Ich will gut Deutsch lernen. Ich möchte nach Berlin fahren.",
     "sol_ar": "ضع المصدر في آخر كل جملة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ich kann heute nicht",
+   "audio": "a1-11.mp3",
+   "questions": [
+    {
+     "q": "لماذا لا يستطيع الحضور اليوم؟",
+     "options": [
+      "لأنه مريض",
+      "لأنه يجب أن يعمل",
+      "لأنه مسافر",
+      "لأنه مشغول بأطفاله"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يريدون أن يفعلوا معاً؟",
+     "options": [
+      "أن يأكلوا في مطعم",
+      "أن يطبخوا",
+      "أن يسافروا",
+      "أن يتعلموا"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "متى يجب أن يكون في البيت؟",
+     "options": [
+      "الثامنة",
+      "السابعة",
+      "التاسعة",
+      "العاشرة"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 12,
@@ -3706,7 +4102,43 @@
     "sample": "Steh bitte früh auf! Kauf heute ein! Mach die Tür zu! Hör nicht so laut Musik!",
     "sol_ar": "السابقة المنفصلة في آخر الجملة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Mach das Fenster auf!",
+   "audio": "a1-12.mp3",
+   "questions": [
+    {
+     "q": "كم الساعة؟",
+     "options": [
+      "السابعة",
+      "الثامنة",
+      "التاسعة",
+      "العاشرة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يطلب منه أن يفعل بالنافذة؟",
+     "options": [
+      "أن يفتحها",
+      "أن يغلقها",
+      "أن ينظفها",
+      "لا شيء"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "بماذا ينبّهه في النهاية؟",
+     "options": [
+      "أن يأخذ مظلته",
+      "أن لا ينسى مفتاحه",
+      "أن يتصل به",
+      "أن يشتري خبزاً"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 13,
@@ -4000,7 +4432,43 @@
     "sample": "Ich stehe um sieben Uhr auf. Am Montag arbeite ich. Am Freitag treffe ich Freunde. Im Juli habe ich Urlaub.",
     "sol_ar": "استخدم um للساعة، و am لليوم، و im للشهر."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ein Termin",
+   "audio": "a1-13.mp3",
+   "questions": [
+    {
+     "q": "أي يوم يختار الموعد؟",
+     "options": [
+      "الاثنين",
+      "الثلاثاء",
+      "الأربعاء",
+      "الخميس"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "في أي ساعة؟",
+     "options": [
+      "التاسعة",
+      "العاشرة",
+      "الحادية عشرة",
+      "الثانية عشرة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "لماذا لم يقبل يوم الاثنين؟",
+     "options": [
+      "لأنه مسافر",
+      "لأنه يعمل",
+      "لأنه مريض",
+      "لأنه لا يريد"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 14,
@@ -4341,7 +4809,43 @@
     "sample": "Das Buch liegt auf dem Tisch. Die Schuhe stehen unter dem Stuhl. Das Bild hängt an der Wand. Der Schrank steht neben der Tür.",
     "sol_ar": "استخدم الجر لأنك تصف مكاناً ثابتاً."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Wo ist die Brille?",
+   "audio": "a1-14.mp3",
+   "questions": [
+    {
+     "q": "أين النظارة أولاً؟",
+     "options": [
+      "على الطاولة",
+      "على الثلاجة",
+      "على السرير",
+      "في الحقيبة"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "لمن النظارة التي على الطاولة؟",
+     "options": [
+      "للأم",
+      "للأب",
+      "للأخ",
+      "للجار"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "أين النظارة المطلوبة؟",
+     "options": [
+      "في المطبخ على الثلاجة",
+      "في الغرفة",
+      "في السيارة",
+      "في الحمام"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  },
  {
   "unit": 15,
@@ -4613,7 +5117,43 @@
     "sample": "Am Sonntag stehe ich spät auf. Ich bleibe zu Hause, weil ich müde bin. Am Nachmittag möchte ich lesen. Am Abend koche ich und sehe fern.",
     "sol_ar": "انتبه إلى موضع الفعل بعد كل رابط."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Am Montag um sieben",
+   "audio": "a1-15.mp3",
+   "questions": [
+    {
+     "q": "متى يذهب إلى العمل؟",
+     "options": [
+      "الاثنين السابعة",
+      "الثلاثاء السابعة",
+      "الاثنين الثامنة",
+      "الأربعاء"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "مع من يذهب إلى السينما؟",
+     "options": [
+      "مع أخيه",
+      "مع صديقه",
+      "مع زوجته",
+      "وحده"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يفعل يوم الثلاثاء؟",
+     "options": [
+      "يطبخ",
+      "يتعلم الألمانية في البيت",
+      "يسافر",
+      "يعمل"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 16,
@@ -4960,7 +5500,43 @@
     "sample": "Gestern bin ich um acht Uhr aufgestanden. Ich habe Kaffee getrunken. Dann bin ich zur Arbeit gefahren. Am Abend habe ich eingekauft.",
     "sol_ar": "اختر الفعل المساعد المناسب وضع اسم المفعول في الآخر."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Was hast du gemacht?",
+   "audio": "a1-16.mp3",
+   "questions": [
+    {
+     "q": "ماذا فعل الأول في نهاية الأسبوع؟",
+     "options": [
+      "رأى فيلماً",
+      "طبخ",
+      "سافر",
+      "قرأ كتاباً"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا فعل الثاني؟",
+     "options": [
+      "ركب الدراجة وجلس في الحديقة",
+      "نام كثيراً",
+      "عمل",
+      "ذهب إلى السينما"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "بمن اتصل في المساء؟",
+     "options": [
+      "بأبيه",
+      "بأمه",
+      "بصديقه",
+      "بأخيه"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 17,
@@ -5336,7 +5912,43 @@
     "sample": "Ich bin Student und ich bin ledig. Meine Eltern wohnen in Amman. Ich habe zwei Schwestern. Ich miete ein Zimmer in Jena. Das Zimmer ist klein, aber schön.",
     "sol_ar": "استخدم ضمائر الملكية المناسبة."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Meine Familie und mein Beruf",
+   "audio": "a1-17.mp3",
+   "questions": [
+    {
+     "q": "ما عمل علي؟",
+     "options": [
+      "بائع",
+      "طبيب",
+      "طاهٍ",
+      "سائق"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ما عمل زوجته؟",
+     "options": [
+      "معلمة",
+      "طبيبة",
+      "بائعة",
+      "طالبة"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "أين يعمل أخوه؟",
+     "options": [
+      "في مدرسة",
+      "في فندق",
+      "في بنك",
+      "في مستشفى"
+     ],
+     "answer": 1
+    }
+   ]
+  }
  },
  {
   "unit": 18,
@@ -5767,6 +6379,42 @@
     "sample": "Am Morgen stehe ich um sieben Uhr auf. Ich frühstücke Brot und Käse. Dann gehe ich zur Arbeit. Am Mittag esse ich Reis mit Hähnchen. Am Abend komme ich nach Hause. Um elf Uhr gehe ich schlafen.",
     "sol_ar": "نوّع بداية الجمل، وأبقِ الفعل في الموقع الثاني."
    }
-  ]
+  ],
+  "listening": {
+   "title": "Ein Tag mit vielen Terminen",
+   "audio": "a1-18.mp3",
+   "questions": [
+    {
+     "q": "لماذا يذهب إلى الطبيب؟",
+     "options": [
+      "لأنه مصاب بالحمى",
+      "لأن عنده صداعاً",
+      "لأنه متعب",
+      "لأنه يجب أن يعمل"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "ماذا يشتري من السوبرماركت؟",
+     "options": [
+      "خبزاً وجبنة وفواكه",
+      "لحماً وخضاراً",
+      "حليباً فقط",
+      "لا شيء"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "ماذا يشتري من المحطة؟",
+     "options": [
+      "تذكرة",
+      "صحيفة",
+      "قهوة",
+      "حقيبة"
+     ],
+     "answer": 0
+    }
+   ]
+  }
  }
 ]

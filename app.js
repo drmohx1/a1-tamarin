@@ -104,7 +104,8 @@ function renderHome(){
   const b1 = el('a','btn primary', STATE.last? 'أكمل من حيث توقفت' : 'ابدأ من الوحدة الأولى');
   b1.href = '#' + (STATE.last || 'u1');
   const b2 = el('a','btn ghost','كل الحلول'); b2.href = '#solutions';
-  cta.appendChild(b1); cta.appendChild(b2);
+  const b3 = el('a','btn ghost','طباعة / PDF'); b3.href = '#print';
+  cta.appendChild(b1); cta.appendChild(b2); cta.appendChild(b3);
   cover.appendChild(cta);
   app.appendChild(cover);
 

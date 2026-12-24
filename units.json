@@ -1,0 +1,4005 @@
+[
+ {
+  "unit": 1,
+  "title_ar": "الألفباء والأصوات",
+  "title_de": "Buchstaben und Laute",
+  "intro_ar": "تتكوّن الألفباء الألمانية من 26 حرفاً لاتينياً، وتُضاف إليها أربعة أحرف خاصة: ä و ö و ü و ß.\n\nالحروف الصوتية الأساسية هي: a, e, i, o, u، ومعها ä, ö, ü. أما بقية الحروف فهي في الغالب ساكنة. والحرف y يُنطق غالباً مثل ü أو i أو «ي».\n\nقد يكون الحرف الصوتي طويلاً أو قصيراً. فهو طويل غالباً إذا تكرر (Tee) أو جاء بعده حرف h (Uhr)، وقصير غالباً إذا جاء بعده حرفان ساكنان متماثلان (Mutter).\n\nتُكتب الأسماء في الألمانية دائماً بحرف أول كبير، مثل: das Haus.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "الأحرف الألمانية وأسماؤها (النطق العربي تقريبي)",
+    "head": [
+     "الحرف",
+     "اسمه",
+     "الحرف",
+     "اسمه"
+    ],
+    "rows": [
+     [
+      "A a",
+      "آ",
+      "N n",
+      "إِنْ"
+     ],
+     [
+      "B b",
+      "بيه",
+      "O o",
+      "أو (بضم الشفتين)"
+     ],
+     [
+      "C c",
+      "تسيه",
+      "P p",
+      "پيه"
+     ],
+     [
+      "D d",
+      "ديه",
+      "Q q",
+      "كو"
+     ],
+     [
+      "E e",
+      "إيه",
+      "R r",
+      "إير"
+     ],
+     [
+      "F f",
+      "إِفْ",
+      "S s",
+      "إِسْ"
+     ],
+     [
+      "G g",
+      "گيه",
+      "T t",
+      "تيه"
+     ],
+     [
+      "H h",
+      "ها",
+      "U u",
+      "أو (مثل «نور»)"
+     ],
+     [
+      "I i",
+      "إي",
+      "V v",
+      "فاو"
+     ],
+     [
+      "J j",
+      "يوت",
+      "W w",
+      "ڤيه"
+     ],
+     [
+      "K k",
+      "كا",
+      "X x",
+      "إِكْس"
+     ],
+     [
+      "L l",
+      "إِلْ",
+      "Y y",
+      "أوبسيلون"
+     ],
+     [
+      "M m",
+      "إِمْ",
+      "Z z",
+      "تست"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "أحرف يختلف نطقها عن الإنجليزية",
+    "head": [
+     "الحرف",
+     "نطقه في الكلمة",
+     "مثال",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "j",
+      "ي",
+      "ja",
+      "نعم"
+     ],
+     [
+      "w",
+      "ڤ",
+      "Wasser",
+      "ماء"
+     ],
+     [
+      "v",
+      "ف غالباً",
+      "Vater",
+      "أب"
+     ],
+     [
+      "z",
+      "تس",
+      "Zug",
+      "قطار"
+     ],
+     [
+      "s قبل حرف صوتي",
+      "ز",
+      "Sonne",
+      "شمس"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الأحرف الخاصة",
+    "head": [
+     "الحرف",
+     "طريقة نطقه",
+     "مثال",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "ä",
+      "قريب من الإمالة في «إيه»",
+      "Käse",
+      "جبن"
+     ],
+     [
+      "ö",
+      "انطق e مع ضم الشفتين",
+      "schön",
+      "جميل"
+     ],
+     [
+      "ü",
+      "انطق i مع ضم الشفتين",
+      "Tür",
+      "باب"
+     ],
+     [
+      "ß",
+      "س",
+      "Straße",
+      "شارع"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الأحرف المركبة",
+    "head": [
+     "التركيب",
+     "نطقه",
+     "مثال",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "sch",
+      "ش",
+      "Schule",
+      "مدرسة"
+     ],
+     [
+      "ch بعد a, o, u, au",
+      "خ",
+      "Buch",
+      "كتاب"
+     ],
+     [
+      "ch بعد e, i, ä, ö, ü, eu",
+      "صوت رقيق بين «ش» و«خ»",
+      "ich",
+      "أنا"
+     ],
+     [
+      "ei",
+      "آي",
+      "mein",
+      "لي (ضمير الملكية)"
+     ],
+     [
+      "ie",
+      "إي طويلة",
+      "Liebe",
+      "حب"
+     ],
+     [
+      "eu",
+      "أوي",
+      "neu",
+      "جديد"
+     ],
+     [
+      "äu",
+      "أوي",
+      "Häuser",
+      "بيوت"
+     ],
+     [
+      "ph",
+      "ف",
+      "Alphabet",
+      "الألفباء"
+     ],
+     [
+      "ck",
+      "ك",
+      "Jacke",
+      "سترة"
+     ],
+     [
+      "chs",
+      "كس",
+      "sechs",
+      "ستة"
+     ],
+     [
+      "qu",
+      "كڤ",
+      "Quelle",
+      "نبع، مصدر"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة للنطق",
+    "items": [
+     {
+      "de": "Das Buch ist neu.",
+      "ar": "الكتاب جديد."
+     },
+     {
+      "de": "Die Schule ist schön.",
+      "ar": "المدرسة جميلة."
+     },
+     {
+      "de": "Ich trinke Wasser.",
+      "ar": "أنا أشرب الماء."
+     },
+     {
+      "de": "Mein Vater ist hier.",
+      "ar": "أبي هنا."
+     },
+     {
+      "de": "Wie schreibt man das?",
+      "ar": "كيف تُكتب هذه الكلمة؟"
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "انتبه إلى الفرق بين ei و ie: التركيب ei يُنطق «آي» كما في nein، والتركيب ie يُنطق «إي» طويلة كما في vier."
+   },
+   {
+    "type": "note",
+    "text_ar": "في أول الكلمة أو أول جزء منها يُنطق sp «شپ» مثل Sport، ويُنطق st «شت» مثل Stadt."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "1.1",
+    "type": "choice",
+    "q": "كم عدد الأحرف الأساسية في الألفباء الألمانية، دون ä و ö و ü و ß؟",
+    "options": [
+     "24",
+     "26",
+     "28"
+    ],
+    "answer": 1,
+    "sol_ar": "الأحرف الأساسية 26 حرفاً."
+   },
+   {
+    "id": "1.2",
+    "type": "choice",
+    "q": "أيّ هذه الأحرف حرف صوتي؟",
+    "options": [
+     "b",
+     "ö",
+     "k"
+    ],
+    "answer": 1,
+    "sol_ar": "ö حرف صوتي، أما b و k فساكنان."
+   },
+   {
+    "id": "1.3",
+    "type": "choice",
+    "q": "كيف يُنطق التركيب ie في كلمة Liebe؟",
+    "options": [
+     "آي",
+     "أوي",
+     "إي طويلة"
+    ],
+    "answer": 2,
+    "sol_ar": "التركيب ie يُنطق «إي» طويلة."
+   },
+   {
+    "id": "1.4",
+    "type": "match",
+    "prompt_ar": "صل الكلمة الألمانية بمعناها",
+    "pairs": [
+     [
+      "die Schule",
+      "المدرسة"
+     ],
+     [
+      "das Buch",
+      "الكتاب"
+     ],
+     [
+      "die Tür",
+      "الباب"
+     ],
+     [
+      "der Käse",
+      "الجبن"
+     ],
+     [
+      "die Jacke",
+      "السترة"
+     ]
+    ]
+   },
+   {
+    "id": "1.5",
+    "type": "fill",
+    "q": "أكمل بالتركيب المناسب: ___ule (مدرسة)",
+    "answers": [
+     "Sch"
+    ],
+    "sol_ar": "صوت «ش» يُكتب sch، والكلمة هي Schule."
+   },
+   {
+    "id": "1.6",
+    "type": "fill",
+    "q": "أكمل بالحرف المناسب: sch___n (جميل)",
+    "answers": [
+     "ö"
+    ],
+    "sol_ar": "الكلمة هي schön بحرف ö."
+   },
+   {
+    "id": "1.7",
+    "type": "fill",
+    "q": "أكمل بـ ei أو ie: Ich h___ße Sami. (اسمي سامي)",
+    "answers": [
+     "ei"
+    ],
+    "sol_ar": "الفعل heißen يُكتب بـ ei ويُنطق «آي»."
+   },
+   {
+    "id": "1.8",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "man",
+     "Wie",
+     "das",
+     "schreibt"
+    ],
+    "answer": "Wie schreibt man das?",
+    "sol_ar": "يبدأ السؤال بأداة الاستفهام Wie، ثم الفعل، ثم الفاعل."
+   },
+   {
+    "id": "1.9",
+    "type": "write",
+    "prompt_ar": "اكتب بالألمانية العدد «ستة»",
+    "answer": "sechs",
+    "accept": [
+     "Sechs"
+    ],
+    "sol_ar": "التركيب chs في sechs يُنطق «كس»."
+   },
+   {
+    "id": "1.10",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص بصوت عالٍ، ثم أجب عن الأسئلة",
+    "text_de": "Hallo! Ich heiße Julia. Ich wohne in München. Ich habe eine Katze. Sie heißt Susi. Susi ist sechs Jahre alt. Sie ist sehr schön.",
+    "questions": [
+     {
+      "q_ar": "أين تسكن Julia؟",
+      "answer": "في ميونخ (in München)."
+     },
+     {
+      "q_ar": "ما اسم القطة؟",
+      "answer": "Susi"
+     },
+     {
+      "q_ar": "كم عمر القطة؟",
+      "answer": "ست سنوات (sechs Jahre)."
+     },
+     {
+      "q_ar": "استخرج من النص كلمتين فيهما ß.",
+      "answer": "heiße و heißt"
+     }
+    ]
+   },
+   {
+    "id": "1.11",
+    "type": "writing",
+    "prompt_ar": "عرّف بنفسك في ثلاث جمل قصيرة: اسمك، ومكان سكنك، وتهجئة اسمك حرفاً حرفاً.",
+    "sample": "Ich heiße Omar. Ich wohne in Berlin. Man schreibt das O-M-A-R.",
+    "sol_ar": "استخدم Ich heiße للاسم، و Ich wohne in للسكن، وانطق كل حرف باسمه عند التهجئة."
+   }
+  ]
+ },
+ {
+  "unit": 2,
+  "title_ar": "الأرقام",
+  "title_de": "Die Zahlen",
+  "intro_ar": "الأعداد من 0 إلى 12 كلمات مستقلة يجب حفظها.\n\nالأعداد من 13 إلى 19 تتكون من الآحاد ثم كلمة zehn، مثل: drei + zehn = dreizehn. وانتبه إلى sechzehn (16) و siebzehn (17).\n\nالعشرات تنتهي غالباً باللاحقة zig، مثل: vierzig. أما 30 فتُكتب dreißig.\n\nفي الأعداد المركبة من 21 إلى 99 نذكر الآحاد أولاً ثم und ثم العشرات، كما في العربية، وتُكتب كلمة واحدة: einundzwanzig (واحد وعشرون).",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "الأعداد من 0 إلى 12",
+    "head": [
+     "العدد",
+     "بالألمانية",
+     "العدد",
+     "بالألمانية"
+    ],
+    "rows": [
+     [
+      "0",
+      "null",
+      "7",
+      "sieben"
+     ],
+     [
+      "1",
+      "eins",
+      "8",
+      "acht"
+     ],
+     [
+      "2",
+      "zwei",
+      "9",
+      "neun"
+     ],
+     [
+      "3",
+      "drei",
+      "10",
+      "zehn"
+     ],
+     [
+      "4",
+      "vier",
+      "11",
+      "elf"
+     ],
+     [
+      "5",
+      "fünf",
+      "12",
+      "zwölf"
+     ],
+     [
+      "6",
+      "sechs",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الأعداد من 13 إلى 19 والعشرات",
+    "head": [
+     "العدد",
+     "بالألمانية",
+     "العدد",
+     "بالألمانية"
+    ],
+    "rows": [
+     [
+      "13",
+      "dreizehn",
+      "20",
+      "zwanzig"
+     ],
+     [
+      "14",
+      "vierzehn",
+      "30",
+      "dreißig"
+     ],
+     [
+      "15",
+      "fünfzehn",
+      "40",
+      "vierzig"
+     ],
+     [
+      "16",
+      "sechzehn",
+      "50",
+      "fünfzig"
+     ],
+     [
+      "17",
+      "siebzehn",
+      "60",
+      "sechzig"
+     ],
+     [
+      "18",
+      "achtzehn",
+      "70",
+      "siebzig"
+     ],
+     [
+      "19",
+      "neunzehn",
+      "80",
+      "achtzig"
+     ],
+     [
+      "",
+      "",
+      "90",
+      "neunzig"
+     ],
+     [
+      "",
+      "",
+      "100",
+      "hundert"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الأعداد المركبة والترتيبية",
+    "head": [
+     "العدد",
+     "بالألمانية"
+    ],
+    "rows": [
+     [
+      "21",
+      "einundzwanzig"
+     ],
+     [
+      "35",
+      "fünfunddreißig"
+     ],
+     [
+      "99",
+      "neunundneunzig"
+     ],
+     [
+      "الأول",
+      "der erste"
+     ],
+     [
+      "الثاني",
+      "der zweite"
+     ],
+     [
+      "الثالث",
+      "der dritte"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "الأعداد في الحياة اليومية",
+    "items": [
+     {
+      "de": "Wie alt bist du?",
+      "ar": "كم عمرك؟"
+     },
+     {
+      "de": "Ich bin zwanzig Jahre alt.",
+      "ar": "عمري عشرون سنة."
+     },
+     {
+      "de": "Wie ist deine Telefonnummer?",
+      "ar": "ما رقم هاتفك؟"
+     },
+     {
+      "de": "Was kostet das Buch?",
+      "ar": "كم سعر الكتاب؟"
+     },
+     {
+      "de": "Das Buch kostet zwölf Euro fünfzig.",
+      "ar": "سعر الكتاب اثنا عشر يورو وخمسون سنتاً."
+     },
+     {
+      "de": "Heute ist mein erster Tag.",
+      "ar": "اليوم هو يومي الأول."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "نقول eins عند العدّ، لكننا نقول ein في الأعداد المركبة: einundzwanzig، ونقول ein أو eine قبل الاسم: ein Euro."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "2.1",
+    "type": "choice",
+    "q": "ما معنى العدد sieben؟",
+    "options": [
+     "6",
+     "7",
+     "9"
+    ],
+    "answer": 1,
+    "sol_ar": "sieben تعني سبعة."
+   },
+   {
+    "id": "2.2",
+    "type": "match",
+    "prompt_ar": "صل العدد المكتوب بالأرقام",
+    "pairs": [
+     [
+      "elf",
+      "11"
+     ],
+     [
+      "zwölf",
+      "12"
+     ],
+     [
+      "drei",
+      "3"
+     ],
+     [
+      "acht",
+      "8"
+     ],
+     [
+      "null",
+      "0"
+     ]
+    ]
+   },
+   {
+    "id": "2.3",
+    "type": "fill",
+    "q": "eins, zwei, ___, vier, fünf",
+    "answers": [
+     "drei"
+    ],
+    "sol_ar": "العدد 3 هو drei."
+   },
+   {
+    "id": "2.4",
+    "type": "choice",
+    "q": "كيف نكتب العدد 16؟",
+    "options": [
+     "sechszehn",
+     "sechzehn",
+     "sechzig"
+    ],
+    "answer": 1,
+    "sol_ar": "يسقط حرف s من sechs في العدد sechzehn."
+   },
+   {
+    "id": "2.5",
+    "type": "write",
+    "prompt_ar": "اكتب العدد 30 بالألمانية",
+    "answer": "dreißig",
+    "accept": [
+     "Dreißig"
+    ],
+    "sol_ar": "ينتهي العدد 30 باللاحقة ßig."
+   },
+   {
+    "id": "2.6",
+    "type": "fill",
+    "q": "sieben + acht = ___ (اكتب الناتج بالحروف)",
+    "answers": [
+     "fünfzehn"
+    ],
+    "sol_ar": "7 + 8 = 15."
+   },
+   {
+    "id": "2.7",
+    "type": "write",
+    "prompt_ar": "اكتب العدد 47 بالحروف",
+    "answer": "siebenundvierzig",
+    "accept": [
+     "Siebenundvierzig"
+    ],
+    "sol_ar": "الآحاد أولاً ثم und ثم العشرات."
+   },
+   {
+    "id": "2.8",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً عن العمر",
+    "words": [
+     "du",
+     "alt",
+     "Wie",
+     "bist"
+    ],
+    "answer": "Wie alt bist du?",
+    "sol_ar": "نسأل عن العمر بعبارة Wie alt."
+   },
+   {
+    "id": "2.9",
+    "type": "fill",
+    "q": "Der Kaffee ___ drei Euro. (سعر القهوة ثلاثة يورو)",
+    "answers": [
+     "kostet"
+    ],
+    "sol_ar": "نستخدم الفعل kosten للسعر، ومع المفرد الغائب kostet."
+   },
+   {
+    "id": "2.10",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Das ist Karim. Er ist dreiundzwanzig Jahre alt. Er wohnt in Bonn. Seine Hausnummer ist siebzehn. Karim kauft ein Buch. Das Buch kostet neun Euro.",
+    "questions": [
+     {
+      "q_ar": "كم عمر Karim؟",
+      "answer": "23 سنة."
+     },
+     {
+      "q_ar": "ما رقم منزله؟",
+      "answer": "17"
+     },
+     {
+      "q_ar": "كم سعر الكتاب؟",
+      "answer": "9 يورو."
+     }
+    ]
+   },
+   {
+    "id": "2.11",
+    "type": "writing",
+    "prompt_ar": "اكتب ثلاث جمل عن عمرك ورقم منزلك ورقم هاتفك (يمكنك استخدام أرقام خيالية)، واكتب الأعداد بالحروف.",
+    "sample": "Ich bin neunzehn Jahre alt. Meine Hausnummer ist acht. Meine Telefonnummer ist null eins sieben zwei fünf.",
+    "sol_ar": "يمكن قراءة رقم الهاتف رقماً رقماً."
+   }
+  ]
+ },
+ {
+  "unit": 3,
+  "title_ar": "التحية والتعريف بالنفس",
+  "title_de": "Begrüßung und sich vorstellen",
+  "intro_ar": "تختلف التحية في الألمانية حسب وقت اليوم. أما Hallo فتصلح في أي وقت مع الأصدقاء ومع معظم الناس.\n\nللمخاطبة صيغتان: du للأصدقاء والعائلة والأطفال، و Sie للغرباء والمواقف الرسمية. وتُكتب Sie الرسمية دائماً بحرف S كبير، ويأتي الفعل معها غالباً منتهياً بـ en.\n\nفي السؤال بأداة استفهام تأتي الأداة أولاً، ثم الفعل، ثم الفاعل: Wo wohnen Sie?",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "التحيات والوداع والشكر",
+    "head": [
+     "العبارة",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "Guten Morgen!",
+      "صباح الخير"
+     ],
+     [
+      "Guten Tag!",
+      "نهارك سعيد"
+     ],
+     [
+      "Guten Abend!",
+      "مساء الخير"
+     ],
+     [
+      "Gute Nacht!",
+      "ليلة سعيدة (قبل النوم)"
+     ],
+     [
+      "Tschüss!",
+      "مع السلامة (غير رسمية)"
+     ],
+     [
+      "Auf Wiedersehen!",
+      "إلى اللقاء (رسمية)"
+     ],
+     [
+      "Danke!",
+      "شكراً"
+     ],
+     [
+      "Bitte!",
+      "عفواً / من فضلك"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "أسئلة التعارف",
+    "head": [
+     "مع du",
+     "مع Sie",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "Wie heißt du?",
+      "Wie heißen Sie?",
+      "ما اسمك؟"
+     ],
+     [
+      "Woher kommst du?",
+      "Woher kommen Sie?",
+      "من أين أنت؟"
+     ],
+     [
+      "Wo wohnst du?",
+      "Wo wohnen Sie?",
+      "أين تسكن؟"
+     ],
+     [
+      "Was sprichst du?",
+      "Was sprechen Sie?",
+      "ما اللغات التي تتكلمها؟"
+     ],
+     [
+      "Wie ist deine Adresse?",
+      "Wie ist Ihre Adresse?",
+      "ما عنوانك؟"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة للإجابة",
+    "items": [
+     {
+      "de": "Ich heiße Layla Haddad.",
+      "ar": "اسمي ليلى حداد."
+     },
+     {
+      "de": "Ich komme aus Jordanien.",
+      "ar": "أنا من الأردن."
+     },
+     {
+      "de": "Ich wohne in Hamburg.",
+      "ar": "أسكن في هامبورغ."
+     },
+     {
+      "de": "Ich spreche Arabisch und ein bisschen Deutsch.",
+      "ar": "أتكلم العربية وقليلاً من الألمانية."
+     },
+     {
+      "de": "Meine Adresse ist Gartenstraße 5.",
+      "ar": "عنواني شارع الحديقة، رقم 5."
+     },
+     {
+      "de": "Meine Telefonnummer ist null eins fünf sieben.",
+      "ar": "رقم هاتفي صفر واحد خمسة سبعة."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "نسأل «كيف حالك؟» مع الصديق: Wie geht's? ومع الغريب: Wie geht es Ihnen? والجواب: Danke, gut."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "3.1",
+    "type": "choice",
+    "q": "ماذا تقول في الساعة الثامنة صباحاً؟",
+    "options": [
+     "Guten Abend!",
+     "Gute Nacht!",
+     "Guten Morgen!"
+    ],
+    "answer": 2,
+    "sol_ar": "Guten Morgen هي تحية الصباح."
+   },
+   {
+    "id": "3.2",
+    "type": "match",
+    "prompt_ar": "صل العبارة بمعناها",
+    "pairs": [
+     [
+      "Danke!",
+      "شكراً"
+     ],
+     [
+      "Tschüss!",
+      "مع السلامة"
+     ],
+     [
+      "Guten Abend!",
+      "مساء الخير"
+     ],
+     [
+      "Gute Nacht!",
+      "ليلة سعيدة"
+     ]
+    ]
+   },
+   {
+    "id": "3.3",
+    "type": "choice",
+    "q": "تتحدث مع موظف لا تعرفه. أي سؤال تستخدم؟",
+    "options": [
+     "Wie heißt du?",
+     "Wie heißen Sie?",
+     "Wie heiße ich?"
+    ],
+    "answer": 1,
+    "sol_ar": "نستخدم Sie في المواقف الرسمية."
+   },
+   {
+    "id": "3.4",
+    "type": "fill",
+    "q": "Ich komme ___ Ägypten.",
+    "answers": [
+     "aus"
+    ],
+    "sol_ar": "نذكر بلد الأصل بحرف الجر aus."
+   },
+   {
+    "id": "3.5",
+    "type": "fill",
+    "q": "Ich wohne ___ Berlin.",
+    "answers": [
+     "in"
+    ],
+    "sol_ar": "نذكر مدينة السكن بحرف الجر in."
+   },
+   {
+    "id": "3.6",
+    "type": "fill",
+    "q": "___ kommen Sie? – Aus Syrien.",
+    "answers": [
+     "Woher"
+    ],
+    "sol_ar": "Woher تعني «من أين»."
+   },
+   {
+    "id": "3.7",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "wohnen",
+     "Wo",
+     "Sie"
+    ],
+    "answer": "Wo wohnen Sie?",
+    "sol_ar": "أداة الاستفهام، ثم الفعل، ثم الفاعل."
+   },
+   {
+    "id": "3.8",
+    "type": "write",
+    "prompt_ar": "حوّل السؤال إلى الصيغة الرسمية: Was sprichst du?",
+    "answer": "Was sprechen Sie?",
+    "accept": [
+     "Was sprechen Sie"
+    ],
+    "sol_ar": "مع Sie يعود الفعل إلى صيغة sprechen."
+   },
+   {
+    "id": "3.9",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Guten Tag! Ich heiße Yusuf Amin. Ich komme aus Marokko. Jetzt wohne ich in Köln. Meine Adresse ist Schulstraße 10. Ich spreche Arabisch, Französisch und ein bisschen Deutsch. Auf Wiedersehen!",
+    "questions": [
+     {
+      "q_ar": "من أي بلد Yusuf؟",
+      "answer": "من المغرب."
+     },
+     {
+      "q_ar": "أين يسكن الآن؟",
+      "answer": "في كولونيا (in Köln)."
+     },
+     {
+      "q_ar": "ما عنوانه؟",
+      "answer": "Schulstraße 10"
+     },
+     {
+      "q_ar": "ما اللغات التي يتكلمها؟",
+      "answer": "العربية والفرنسية وقليلاً من الألمانية."
+     }
+    ]
+   },
+   {
+    "id": "3.10",
+    "type": "writing",
+    "prompt_ar": "عرّف بنفسك: ابدأ بتحية، ثم اذكر اسمك وبلدك ومكان سكنك ولغاتك، واختم بالوداع.",
+    "sample": "Hallo! Ich heiße Nour. Ich komme aus dem Libanon. Ich wohne in Bremen. Ich spreche Arabisch und Englisch. Tschüss!",
+    "sol_ar": "بعض أسماء البلدان تأخذ أداة، مثل: aus dem Libanon و aus dem Irak."
+   }
+  ]
+ },
+ {
+  "unit": 4,
+  "title_ar": "الضمائر الشخصية والفعلان sein و haben",
+  "title_de": "Personalpronomen, sein und haben",
+  "intro_ar": "الضمير الشخصي يحل محل الاسم، ومنه: ich (أنا)، du (أنتَ/أنتِ)، er (هو)، sie (هي)، es (للاسم المحايد)، wir (نحن)، ihr (أنتم)، sie (هم)، Sie (حضرتك/حضراتكم).\n\nللكلمة sie ثلاثة استعمالات: sie بمعنى «هي» ويأتي فعلها مثل er، و sie بمعنى «هم» ويأتي فعلها بصيغة الجمع، و Sie الرسمية وتُكتب دائماً بحرف كبير.\n\nالفعلان sein (يكون) و haben (يملك) فعلان غير نظاميين ويجب حفظ تصريفهما. نستخدم sein للاسم والمهنة والأصل والصفة والعمر، ونستخدم haben للملكية وللحديث عن الإخوة والأخوات، ومع تعبيرات مثل Hunger و Durst و Zeit.\n\nلا نحتاج في العربية إلى فعل في جملة «أنا طالب»، أما في الألمانية فالفعل ضروري: Ich bin Student.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "تصريف sein و haben",
+    "head": [
+     "الضمير",
+     "sein",
+     "haben"
+    ],
+    "rows": [
+     [
+      "ich",
+      "bin",
+      "habe"
+     ],
+     [
+      "du",
+      "bist",
+      "hast"
+     ],
+     [
+      "er / sie / es",
+      "ist",
+      "hat"
+     ],
+     [
+      "wir",
+      "sind",
+      "haben"
+     ],
+     [
+      "ihr",
+      "seid",
+      "habt"
+     ],
+     [
+      "sie / Sie",
+      "sind",
+      "haben"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة مع sein",
+    "items": [
+     {
+      "de": "Ich bin Student.",
+      "ar": "أنا طالب."
+     },
+     {
+      "de": "Sie ist aus Syrien.",
+      "ar": "هي من سوريا."
+     },
+     {
+      "de": "Wir sind müde.",
+      "ar": "نحن متعبون."
+     },
+     {
+      "de": "Wie alt bist du? Ich bin 23 Jahre alt.",
+      "ar": "كم عمرك؟ عمري 23 سنة."
+     },
+     {
+      "de": "Seid ihr zu Hause?",
+      "ar": "هل أنتم في البيت؟"
+     }
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة مع haben",
+    "items": [
+     {
+      "de": "Ich habe ein Buch.",
+      "ar": "عندي كتاب."
+     },
+     {
+      "de": "Hast du Geschwister?",
+      "ar": "هل لديك إخوة أو أخوات؟"
+     },
+     {
+      "de": "Er hat eine Schwester.",
+      "ar": "لديه أخت."
+     },
+     {
+      "de": "Wir haben Hunger.",
+      "ar": "نحن جائعون."
+     },
+     {
+      "de": "Haben Sie Zeit?",
+      "ar": "هل لديك وقت؟"
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "العمر في الألمانية يأتي مع sein لا مع haben: Ich bin 23 Jahre alt."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "4.1",
+    "type": "choice",
+    "q": "ما الضمير الذي يعني «نحن»؟",
+    "options": [
+     "ihr",
+     "wir",
+     "er"
+    ],
+    "answer": 1,
+    "sol_ar": "wir تعني نحن."
+   },
+   {
+    "id": "4.2",
+    "type": "match",
+    "prompt_ar": "صل الضمير بمعناه",
+    "pairs": [
+     [
+      "ich",
+      "أنا"
+     ],
+     [
+      "du",
+      "أنتَ / أنتِ"
+     ],
+     [
+      "er",
+      "هو"
+     ],
+     [
+      "ihr",
+      "أنتم"
+     ],
+     [
+      "wir",
+      "نحن"
+     ]
+    ]
+   },
+   {
+    "id": "4.3",
+    "type": "choice",
+    "q": "أيّ ضمير يحل محل Herr Weber في الحديث عنه؟",
+    "options": [
+     "er",
+     "sie",
+     "es"
+    ],
+    "answer": 0,
+    "sol_ar": "Herr Weber مذكر مفرد، فضميره er."
+   },
+   {
+    "id": "4.4",
+    "type": "fill",
+    "q": "Ich ___ aus Jordanien.",
+    "answers": [
+     "bin",
+     "komme"
+    ],
+    "sol_ar": "مع ich نقول bin، ويصح أيضاً الفعل komme."
+   },
+   {
+    "id": "4.5",
+    "type": "fill",
+    "q": "Du ___ sehr nett. (أنت لطيف جداً)",
+    "answers": [
+     "bist"
+    ],
+    "sol_ar": "تصريف sein مع du هو bist."
+   },
+   {
+    "id": "4.6",
+    "type": "fill",
+    "q": "Mein Bruder ___ ein Auto. (أخي لديه سيارة)",
+    "answers": [
+     "hat"
+    ],
+    "sol_ar": "Mein Bruder يعادل er، فنقول hat."
+   },
+   {
+    "id": "4.7",
+    "type": "choice",
+    "q": "___ ihr Geschwister?",
+    "options": [
+     "Habt",
+     "Hast",
+     "Haben"
+    ],
+    "answer": 0,
+    "sol_ar": "تصريف haben مع ihr هو habt."
+   },
+   {
+    "id": "4.8",
+    "type": "choice",
+    "q": "في جملة «Sie sind Lehrerin.» المقصود بـ Sie:",
+    "options": [
+     "هي",
+     "حضرتكِ",
+     "أنتم"
+    ],
+    "answer": 1,
+    "sol_ar": "الفعل sind مع مهنة مفردة Lehrerin يدل على Sie الرسمية."
+   },
+   {
+    "id": "4.9",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "du",
+     "Geschwister",
+     "Hast"
+    ],
+    "answer": "Hast du Geschwister?",
+    "sol_ar": "في سؤال نعم أو لا يأتي الفعل أولاً."
+   },
+   {
+    "id": "4.10",
+    "type": "write",
+    "prompt_ar": "ترجم إلى الألمانية: «نحن طلاب.»",
+    "answer": "Wir sind Studenten.",
+    "accept": [
+     "Wir sind Studentinnen.",
+     "Wir sind Schüler.",
+     "Wir sind Schülerinnen.",
+     "Wir sind Studierende."
+    ],
+    "sol_ar": "مع wir نقول sind."
+   },
+   {
+    "id": "4.11",
+    "type": "write",
+    "prompt_ar": "حوّل الجملة إلى صيغة الجمع: Er hat Zeit.",
+    "answer": "Sie haben Zeit.",
+    "accept": [
+     "sie haben Zeit."
+    ],
+    "sol_ar": "جمع er هو sie، ويصبح الفعل haben."
+   },
+   {
+    "id": "4.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Hallo, ich bin Rami. Ich bin 23 Jahre alt und ich bin Student. Ich habe eine Schwester. Sie heißt Dina. Sie ist 18 Jahre alt. Wir haben eine Katze. Sie ist sehr klein.",
+    "questions": [
+     {
+      "q_ar": "ما عمل Rami؟",
+      "answer": "هو طالب."
+     },
+     {
+      "q_ar": "كم عمر أخته؟",
+      "answer": "18 سنة."
+     },
+     {
+      "q_ar": "على من يعود الضمير Sie في الجملة الأخيرة؟",
+      "answer": "على القطة (die Katze)."
+     }
+    ]
+   },
+   {
+    "id": "4.13",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عن نفسك مستخدماً sein و haben.",
+    "sample": "Ich bin Sara. Ich bin 20 Jahre alt. Ich habe zwei Brüder. Wir haben einen Hund.",
+    "sol_ar": "استخدم sein للتعريف والعمر، و haben للملكية."
+   }
+  ]
+ },
+ {
+  "unit": 5,
+  "title_ar": "الأفعال النظامية في المضارع",
+  "title_de": "Regelmäßige Verben im Präsens",
+  "intro_ar": "ينتهي مصدر الفعل الألماني غالباً بـ en، مثل: wohnen. وعند حذف هذه النهاية نحصل على جذر الفعل: wohn. ثم نضيف إلى الجذر النهاية المناسبة للضمير: e, st, t, en, t, en.\n\nفي الجملة الخبرية يأتي الفعل المصرَّف دائماً في الموقع الثاني: Ich lerne heute Deutsch. وإذا بدأت الجملة بظرف بقي الفعل ثانياً وجاء الفاعل بعده: Heute lerne ich Deutsch.\n\nإذا انتهى الجذر بـ d أو t أضفنا e قبل النهايتين st و t: du arbeitest, er redet.\n\nإذا انتهى الجذر بـ s أو ß أو z أضفنا مع du الحرف t فقط: du heißt, du reist, du benutzt.\n\nفي الأفعال المنتهية بـ eln نحذف غالباً حرف e من الجذر مع ich: ich sammle, ich lächle.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "نهايات التصريف",
+    "head": [
+     "الضمير",
+     "النهاية",
+     "wohnen",
+     "arbeiten"
+    ],
+    "rows": [
+     [
+      "ich",
+      "-e",
+      "wohne",
+      "arbeite"
+     ],
+     [
+      "du",
+      "-st",
+      "wohnst",
+      "arbeitest"
+     ],
+     [
+      "er / sie / es",
+      "-t",
+      "wohnt",
+      "arbeitet"
+     ],
+     [
+      "wir",
+      "-en",
+      "wohnen",
+      "arbeiten"
+     ],
+     [
+      "ihr",
+      "-t",
+      "wohnt",
+      "arbeitet"
+     ],
+     [
+      "sie / Sie",
+      "-en",
+      "wohnen",
+      "arbeiten"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "حالات خاصة",
+    "head": [
+     "الضمير",
+     "heißen",
+     "benutzen",
+     "sammeln"
+    ],
+    "rows": [
+     [
+      "ich",
+      "heiße",
+      "benutze",
+      "sammle"
+     ],
+     [
+      "du",
+      "heißt",
+      "benutzt",
+      "sammelst"
+     ],
+     [
+      "er / sie / es",
+      "heißt",
+      "benutzt",
+      "sammelt"
+     ],
+     [
+      "wir",
+      "heißen",
+      "benutzen",
+      "sammeln"
+     ],
+     [
+      "ihr",
+      "heißt",
+      "benutzt",
+      "sammelt"
+     ],
+     [
+      "sie / Sie",
+      "heißen",
+      "benutzen",
+      "sammeln"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich komme aus dem Irak.",
+      "ar": "أنا من العراق."
+     },
+     {
+      "de": "Du lernst Deutsch.",
+      "ar": "أنت تتعلم الألمانية."
+     },
+     {
+      "de": "Er macht die Hausaufgaben.",
+      "ar": "هو يحل الواجبات المنزلية."
+     },
+     {
+      "de": "Die Kinder spielen im Park.",
+      "ar": "الأطفال يلعبون في الحديقة."
+     },
+     {
+      "de": "Am Samstag kauft sie Obst.",
+      "ar": "يوم السبت تشتري الفاكهة."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "الموقع الثاني لا يعني الكلمة الثانية دائماً: Am Samstag عبارة واحدة تحتل الموقع الأول، ثم يأتي الفعل."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "5.1",
+    "type": "choice",
+    "q": "ما جذر الفعل lernen؟",
+    "options": [
+     "lerne",
+     "lern",
+     "ler"
+    ],
+    "answer": 1,
+    "sol_ar": "نحذف النهاية en فيبقى lern."
+   },
+   {
+    "id": "5.2",
+    "type": "match",
+    "prompt_ar": "صل الفعل بمعناه",
+    "pairs": [
+     [
+      "wohnen",
+      "يسكن"
+     ],
+     [
+      "kommen",
+      "يأتي"
+     ],
+     [
+      "spielen",
+      "يلعب"
+     ],
+     [
+      "kaufen",
+      "يشتري"
+     ],
+     [
+      "arbeiten",
+      "يعمل"
+     ]
+    ]
+   },
+   {
+    "id": "5.3",
+    "type": "fill",
+    "q": "Ich ___ in Dresden. (wohnen)",
+    "answers": [
+     "wohne"
+    ],
+    "sol_ar": "نهاية ich هي e."
+   },
+   {
+    "id": "5.4",
+    "type": "fill",
+    "q": "Du ___ Fußball. (spielen)",
+    "answers": [
+     "spielst"
+    ],
+    "sol_ar": "نهاية du هي st."
+   },
+   {
+    "id": "5.5",
+    "type": "fill",
+    "q": "Ihr ___ Deutsch. (lernen)",
+    "answers": [
+     "lernt"
+    ],
+    "sol_ar": "نهاية ihr هي t."
+   },
+   {
+    "id": "5.6",
+    "type": "choice",
+    "q": "Er ___ in einem Büro.",
+    "options": [
+     "arbeitt",
+     "arbeitet",
+     "arbeiten"
+    ],
+    "answer": 1,
+    "sol_ar": "الجذر ينتهي بـ t فنضيف e قبل النهاية."
+   },
+   {
+    "id": "5.7",
+    "type": "choice",
+    "q": "Du ___ oft nach Österreich. (reisen)",
+    "options": [
+     "reisst",
+     "reisest",
+     "reist"
+    ],
+    "answer": 2,
+    "sol_ar": "الجذر ينتهي بـ s فنضيف t فقط."
+   },
+   {
+    "id": "5.8",
+    "type": "fill",
+    "q": "Ich ___ Briefmarken. (sammeln)",
+    "answers": [
+     "sammle"
+    ],
+    "sol_ar": "نحذف e من الجذر مع ich. وتُسمع أيضاً في الكلام sammele، لكن sammle هي الشائعة."
+   },
+   {
+    "id": "5.9",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات، وابدأ بكلمة Heute",
+    "words": [
+     "ich",
+     "Heute",
+     "Deutsch",
+     "lerne"
+    ],
+    "answer": "Heute lerne ich Deutsch.",
+    "sol_ar": "الفعل في الموقع الثاني، والفاعل بعده."
+   },
+   {
+    "id": "5.10",
+    "type": "write",
+    "prompt_ar": "حوّل الجملة إلى الضمير du: Ich heiße Ali.",
+    "answer": "Du heißt Ali.",
+    "accept": [
+     "du heißt Ali."
+    ],
+    "sol_ar": "مع du في الفعل heißen نضيف t فقط."
+   },
+   {
+    "id": "5.11",
+    "type": "write",
+    "prompt_ar": "ترجم إلى الألمانية: «نحن نشتري خبزاً.»",
+    "answer": "Wir kaufen Brot.",
+    "accept": [
+     "Wir kaufen ein Brot."
+    ],
+    "sol_ar": "مع wir يأتي الفعل مثل المصدر."
+   },
+   {
+    "id": "5.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Lina wohnt in Leipzig. Sie arbeitet in einem Café. Am Abend lernt sie Deutsch. Am Sonntag spielt sie Tennis. Ihr Freund Jonas benutzt oft das Fahrrad.",
+    "questions": [
+     {
+      "q_ar": "أين تعمل Lina؟",
+      "answer": "في مقهى (in einem Café)."
+     },
+     {
+      "q_ar": "متى تتعلم الألمانية؟",
+      "answer": "في المساء (am Abend)."
+     },
+     {
+      "q_ar": "ماذا تفعل يوم الأحد؟",
+      "answer": "تلعب التنس."
+     },
+     {
+      "q_ar": "ماذا يستخدم Jonas كثيراً؟",
+      "answer": "الدراجة (das Fahrrad)."
+     }
+    ]
+   },
+   {
+    "id": "5.13",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عن يومك مستخدماً أربعة أفعال نظامية، وابدأ إحداها بظرف زمان.",
+    "sample": "Ich wohne in Essen. Ich arbeite in einem Supermarkt. Am Abend koche ich. Dann höre ich Musik.",
+    "sol_ar": "ضع الفعل المصرَّف في الموقع الثاني."
+   }
+  ]
+ },
+ {
+  "unit": 6,
+  "title_ar": "الأفعال غير النظامية في المضارع",
+  "title_de": "Unregelmäßige Verben im Präsens",
+  "intro_ar": "بعض الأفعال يتغير حرفها الصوتي في الجذر أثناء التصريف، وأشهر التغيرات ثلاثة: من a إلى ä (ومن au إلى äu)، ومن e إلى i، ومن e إلى ie.\n\nيحدث هذا التغيير مع du و er/sie/es فقط. أما بقية الضمائر فتُصرَّف بلا تغيير: ich fahre, du fährst, er fährt, wir fahren.\n\nالفعلان nehmen و treffen يتغير فيهما أيضاً بعض الحروف الساكنة: du nimmst, du triffst.\n\nوهناك أفعال لها تصريف خاص يجب حفظه، مثل: wissen و haben و sein و werden. فالفعل wissen يتغير مع ich أيضاً، والفعل sein يتغير مع جميع الضمائر.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "التغيير من a إلى ä",
+    "head": [
+     "المصدر",
+     "ich",
+     "du",
+     "er / sie / es"
+    ],
+    "rows": [
+     [
+      "fahren",
+      "fahre",
+      "fährst",
+      "fährt"
+     ],
+     [
+      "schlafen",
+      "schlafe",
+      "schläfst",
+      "schläft"
+     ],
+     [
+      "tragen",
+      "trage",
+      "trägst",
+      "trägt"
+     ],
+     [
+      "laufen",
+      "laufe",
+      "läufst",
+      "läuft"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "التغيير من e إلى i أو ie",
+    "head": [
+     "المصدر",
+     "ich",
+     "du",
+     "er / sie / es"
+    ],
+    "rows": [
+     [
+      "sprechen",
+      "spreche",
+      "sprichst",
+      "spricht"
+     ],
+     [
+      "essen",
+      "esse",
+      "isst",
+      "isst"
+     ],
+     [
+      "geben",
+      "gebe",
+      "gibst",
+      "gibt"
+     ],
+     [
+      "helfen",
+      "helfe",
+      "hilfst",
+      "hilft"
+     ],
+     [
+      "treffen",
+      "treffe",
+      "triffst",
+      "trifft"
+     ],
+     [
+      "nehmen",
+      "nehme",
+      "nimmst",
+      "nimmt"
+     ],
+     [
+      "lesen",
+      "lese",
+      "liest",
+      "liest"
+     ],
+     [
+      "sehen",
+      "sehe",
+      "siehst",
+      "sieht"
+     ],
+     [
+      "empfehlen",
+      "empfehle",
+      "empfiehlst",
+      "empfiehlt"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "أفعال ذات تصريف خاص",
+    "head": [
+     "الضمير",
+     "wissen",
+     "haben",
+     "sein",
+     "werden"
+    ],
+    "rows": [
+     [
+      "ich",
+      "weiß",
+      "habe",
+      "bin",
+      "werde"
+     ],
+     [
+      "du",
+      "weißt",
+      "hast",
+      "bist",
+      "wirst"
+     ],
+     [
+      "er / sie / es",
+      "weiß",
+      "hat",
+      "ist",
+      "wird"
+     ],
+     [
+      "wir",
+      "wissen",
+      "haben",
+      "sind",
+      "werden"
+     ],
+     [
+      "ihr",
+      "wisst",
+      "habt",
+      "seid",
+      "werdet"
+     ],
+     [
+      "sie / Sie",
+      "wissen",
+      "haben",
+      "sind",
+      "werden"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Er fährt nach Berlin.",
+      "ar": "هو يسافر إلى برلين."
+     },
+     {
+      "de": "Das Baby schläft.",
+      "ar": "الرضيع نائم."
+     },
+     {
+      "de": "Sprichst du Deutsch?",
+      "ar": "هل تتكلم الألمانية؟"
+     },
+     {
+      "de": "Sie liest ein Buch.",
+      "ar": "هي تقرأ كتاباً."
+     },
+     {
+      "de": "Ich weiß es nicht.",
+      "ar": "لا أعرف ذلك."
+     },
+     {
+      "de": "Mein Bruder wird Arzt.",
+      "ar": "سيصبح أخي طبيباً."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "مع ihr لا يتغير حرف الجذر: ihr fahrt, ihr sprecht, ihr lest."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "6.1",
+    "type": "choice",
+    "q": "مع أي الضمائر يتغير حرف الجذر في الفعل fahren؟",
+    "options": [
+     "ich و wir",
+     "du و er/sie/es",
+     "ihr و sie"
+    ],
+    "answer": 1,
+    "sol_ar": "التغيير مع du و er/sie/es."
+   },
+   {
+    "id": "6.2",
+    "type": "match",
+    "prompt_ar": "صل المصدر بتصريفه مع er",
+    "pairs": [
+     [
+      "lesen",
+      "liest"
+     ],
+     [
+      "geben",
+      "gibt"
+     ],
+     [
+      "tragen",
+      "trägt"
+     ],
+     [
+      "nehmen",
+      "nimmt"
+     ],
+     [
+      "laufen",
+      "läuft"
+     ]
+    ]
+   },
+   {
+    "id": "6.3",
+    "type": "choice",
+    "q": "Du ___ sehr schnell. (laufen)",
+    "options": [
+     "laufst",
+     "läufst",
+     "läuft"
+    ],
+    "answer": 1,
+    "sol_ar": "يتحول au إلى äu مع du."
+   },
+   {
+    "id": "6.4",
+    "type": "fill",
+    "q": "Er ___ bis neun Uhr. (schlafen)",
+    "answers": [
+     "schläft"
+    ],
+    "sol_ar": "يتحول a إلى ä."
+   },
+   {
+    "id": "6.5",
+    "type": "fill",
+    "q": "Du ___ gut Arabisch. (sprechen)",
+    "answers": [
+     "sprichst"
+    ],
+    "sol_ar": "يتحول e إلى i."
+   },
+   {
+    "id": "6.6",
+    "type": "fill",
+    "q": "Sie ___ einen Apfel. (essen، هي)",
+    "answers": [
+     "isst"
+    ],
+    "sol_ar": "تصريف essen مع sie المفردة هو isst."
+   },
+   {
+    "id": "6.7",
+    "type": "fill",
+    "q": "___ du den Turm? (sehen)",
+    "answers": [
+     "Siehst"
+    ],
+    "sol_ar": "يتحول e إلى ie."
+   },
+   {
+    "id": "6.8",
+    "type": "choice",
+    "q": "Ihr ___ mit dem Bus. (fahren)",
+    "options": [
+     "fährt",
+     "fahrt",
+     "fahren"
+    ],
+    "answer": 1,
+    "sol_ar": "لا يتغير حرف الجذر مع ihr."
+   },
+   {
+    "id": "6.9",
+    "type": "fill",
+    "q": "Ich ___ die Antwort. (wissen)",
+    "answers": [
+     "weiß"
+    ],
+    "sol_ar": "تصريف wissen مع ich هو weiß."
+   },
+   {
+    "id": "6.10",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "du",
+     "mir",
+     "Hilfst"
+    ],
+    "answer": "Hilfst du mir?",
+    "sol_ar": "في سؤال نعم أو لا يأتي الفعل أولاً."
+   },
+   {
+    "id": "6.11",
+    "type": "write",
+    "prompt_ar": "حوّل الجملة إلى er: Ich nehme den Bus.",
+    "answer": "Er nimmt den Bus.",
+    "accept": [
+     "er nimmt den Bus."
+    ],
+    "sol_ar": "تصريف nehmen مع er هو nimmt."
+   },
+   {
+    "id": "6.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Tarek steht am Bahnhof. Er fährt nach Hamburg. Im Zug liest er ein Buch und isst ein Brötchen. In Hamburg trifft er seine Freundin Mona. Mona spricht sehr gut Deutsch und hilft Tarek.",
+    "questions": [
+     {
+      "q_ar": "إلى أين يسافر Tarek؟",
+      "answer": "إلى هامبورغ."
+     },
+     {
+      "q_ar": "ماذا يفعل في القطار؟",
+      "answer": "يقرأ كتاباً ويأكل خبزة صغيرة."
+     },
+     {
+      "q_ar": "من يقابل في هامبورغ؟",
+      "answer": "صديقته Mona."
+     }
+    ]
+   },
+   {
+    "id": "6.13",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عن صديقك مستخدماً أربعة أفعال غير نظامية.",
+    "sample": "Mein Freund heißt Sami. Er spricht drei Sprachen. Er liest gern. Er fährt oft Fahrrad. Am Sonntag schläft er lange.",
+    "sol_ar": "انتبه إلى تغيّر حرف الجذر مع er."
+   }
+  ]
+ },
+ {
+  "unit": 7,
+  "title_ar": "أدوات التعريف والتنكير والجمع",
+  "title_de": "Artikel und Plural",
+  "intro_ar": "للأسماء الألمانية ثلاثة أجناس: المذكر (Maskulinum) وأداته der، والمؤنث (Femininum) وأداته die، والمحايد (Neutrum) وأداته das. ولا يطابق الجنس في الألمانية الجنس في العربية دائماً، لذلك احفظ كل اسم مع أداته.\n\nأداة التنكير هي ein للمذكر والمحايد، و eine للمؤنث. وأداة النفي للاسم هي kein أو keine.\n\nأداة الجمع المعرف هي die لجميع الأجناس. وليس للتنكير أداة في الجمع، أما النفي فيكون بـ keine.\n\nللجمع علامات متعددة، لذلك احفظ صيغة الجمع مع المفرد.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "الأدوات في حالة الرفع",
+    "head": [
+     "الجنس",
+     "المعرفة",
+     "النكرة",
+     "النفي"
+    ],
+    "rows": [
+     [
+      "مذكر",
+      "der Tisch",
+      "ein Tisch",
+      "kein Tisch"
+     ],
+     [
+      "مؤنث",
+      "die Lampe",
+      "eine Lampe",
+      "keine Lampe"
+     ],
+     [
+      "محايد",
+      "das Bett",
+      "ein Bett",
+      "kein Bett"
+     ],
+     [
+      "جمع",
+      "die Tische",
+      "Tische",
+      "keine Tische"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "علامات الجمع",
+    "head": [
+     "العلامة",
+     "المفرد",
+     "الجمع"
+    ],
+    "rows": [
+     [
+      "-e",
+      "der Tisch",
+      "die Tische"
+     ],
+     [
+      "-e مع Umlaut",
+      "der Stuhl",
+      "die Stühle"
+     ],
+     [
+      "-er",
+      "das Kind",
+      "die Kinder"
+     ],
+     [
+      "-er مع Umlaut",
+      "das Buch",
+      "die Bücher"
+     ],
+     [
+      "-n",
+      "die Lampe",
+      "die Lampen"
+     ],
+     [
+      "-en",
+      "die Tür",
+      "die Türen"
+     ],
+     [
+      "-en",
+      "das Bett",
+      "die Betten"
+     ],
+     [
+      "-s",
+      "das Sofa",
+      "die Sofas"
+     ],
+     [
+      "بلا علامة",
+      "das Fenster",
+      "die Fenster"
+     ],
+     [
+      "Umlaut فقط",
+      "der Apfel",
+      "die Äpfel"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Das ist ein Stuhl.",
+      "ar": "هذا كرسي."
+     },
+     {
+      "de": "Der Stuhl ist neu.",
+      "ar": "الكرسي جديد."
+     },
+     {
+      "de": "Das ist keine Tür. Das ist ein Fenster.",
+      "ar": "هذا ليس باباً. هذا شباك."
+     },
+     {
+      "de": "Das sind Bücher.",
+      "ar": "هذه كتب."
+     },
+     {
+      "de": "Die Betten sind groß.",
+      "ar": "الأسرّة كبيرة."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "نقول Das ist مع المفرد، و Das sind مع الجمع."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "7.1",
+    "type": "choice",
+    "q": "___ Tisch",
+    "options": [
+     "der",
+     "die",
+     "das"
+    ],
+    "answer": 0,
+    "sol_ar": "Tisch اسم مذكر."
+   },
+   {
+    "id": "7.2",
+    "type": "choice",
+    "q": "___ Lampe",
+    "options": [
+     "der",
+     "die",
+     "das"
+    ],
+    "answer": 1,
+    "sol_ar": "Lampe اسم مؤنث."
+   },
+   {
+    "id": "7.3",
+    "type": "choice",
+    "q": "___ Fenster",
+    "options": [
+     "der",
+     "die",
+     "das"
+    ],
+    "answer": 2,
+    "sol_ar": "Fenster اسم محايد."
+   },
+   {
+    "id": "7.4",
+    "type": "match",
+    "prompt_ar": "صل الكلمة بمعناها",
+    "pairs": [
+     [
+      "der Stuhl",
+      "الكرسي"
+     ],
+     [
+      "das Bett",
+      "السرير"
+     ],
+     [
+      "die Tür",
+      "الباب"
+     ],
+     [
+      "das Buch",
+      "الكتاب"
+     ],
+     [
+      "das Fenster",
+      "الشباك"
+     ]
+    ]
+   },
+   {
+    "id": "7.5",
+    "type": "fill",
+    "q": "Das ist ___ Lampe. (أداة التنكير)",
+    "answers": [
+     "eine"
+    ],
+    "sol_ar": "مع المؤنث نقول eine."
+   },
+   {
+    "id": "7.6",
+    "type": "fill",
+    "q": "Das ist ___ Buch. (أداة التنكير)",
+    "answers": [
+     "ein"
+    ],
+    "sol_ar": "مع المحايد نقول ein."
+   },
+   {
+    "id": "7.7",
+    "type": "fill",
+    "q": "Ist das ein Bett? – Nein, das ist ___ Bett. Das ist ein Sofa.",
+    "answers": [
+     "kein"
+    ],
+    "sol_ar": "ننفي الاسم المحايد بـ kein."
+   },
+   {
+    "id": "7.8",
+    "type": "write",
+    "prompt_ar": "اكتب جمع der Stuhl مع الأداة",
+    "answer": "die Stühle",
+    "accept": [
+     "Die Stühle"
+    ],
+    "sol_ar": "نضيف e مع Umlaut."
+   },
+   {
+    "id": "7.9",
+    "type": "write",
+    "prompt_ar": "اكتب جمع das Buch مع الأداة",
+    "answer": "die Bücher",
+    "accept": [
+     "Die Bücher"
+    ],
+    "sol_ar": "نضيف er مع Umlaut."
+   },
+   {
+    "id": "7.10",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن جملة منفية",
+    "words": [
+     "ist",
+     "Das",
+     "Tür",
+     "keine"
+    ],
+    "answer": "Das ist keine Tür.",
+    "sol_ar": "تأتي keine قبل الاسم المؤنث."
+   },
+   {
+    "id": "7.11",
+    "type": "write",
+    "prompt_ar": "حوّل الجملة إلى الجمع: Das ist ein Fenster.",
+    "answer": "Das sind Fenster.",
+    "accept": [
+     "das sind Fenster."
+    ],
+    "sol_ar": "نحذف ein، ونستخدم sind، ولا تتغير كلمة Fenster."
+   },
+   {
+    "id": "7.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Das ist mein Zimmer. Hier sind ein Bett, ein Tisch und zwei Stühle. Die Lampe ist neu. Das Fenster ist groß. Die Bücher sind auf dem Tisch. Das ist kein Klassenzimmer!",
+    "questions": [
+     {
+      "q_ar": "كم كرسياً في الغرفة؟",
+      "answer": "كرسيان (zwei Stühle)."
+     },
+     {
+      "q_ar": "ما صفة الشباك؟",
+      "answer": "كبير (groß)."
+     },
+     {
+      "q_ar": "أين الكتب؟",
+      "answer": "على الطاولة (auf dem Tisch)."
+     }
+    ]
+   },
+   {
+    "id": "7.13",
+    "type": "writing",
+    "prompt_ar": "صف غرفتك أو صفك في أربع جمل، واستخدم جملة منفية بـ kein أو keine.",
+    "sample": "Das ist mein Klassenzimmer. Die Tür ist braun. Die Fenster sind groß. Hier ist eine Lampe. Das ist kein Bett, das ist ein Tisch.",
+    "sol_ar": "انتبه إلى أداة كل اسم وإلى صيغة الجمع."
+   }
+  ]
+ },
+ {
+  "unit": 8,
+  "title_ar": "حالة الرفع والنفي",
+  "title_de": "Nominativ, nicht und kein",
+  "intro_ar": "حالة الرفع (Nominativ) هي حالة الفاعل، أي من يقوم بالفعل أو من نتحدث عنه. ونسأل عنه بـ Wer للعاقل و Was لغير العاقل. ويأتي الاسم في حالة الرفع أيضاً بعد الفعل sein: Das ist ein Hund.\n\nأدوات الرفع: der للمذكر، و die للمؤنث، و das للمحايد، و die للجمع.\n\nنستخدم kein لنفي الاسم النكرة، أي الاسم المسبوق بـ ein أو eine أو الذي لا أداة له.\n\nونستخدم nicht لنفي الفعل أو الصفة أو الاسم المعرّف أو أسماء الأشخاص. ويأتي nicht غالباً قبل الصفة، وفي آخر الجملة البسيطة عند نفي الفعل.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "أدوات الرفع",
+    "head": [
+     "الجنس",
+     "المعرفة",
+     "النكرة",
+     "النفي"
+    ],
+    "rows": [
+     [
+      "مذكر",
+      "der Hund",
+      "ein Hund",
+      "kein Hund"
+     ],
+     [
+      "مؤنث",
+      "die Katze",
+      "eine Katze",
+      "keine Katze"
+     ],
+     [
+      "محايد",
+      "das Pferd",
+      "ein Pferd",
+      "kein Pferd"
+     ],
+     [
+      "جمع",
+      "die Hunde",
+      "Hunde",
+      "keine Hunde"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الفرق بين kein و nicht",
+    "head": [
+     "ما ننفيه",
+     "أداة النفي",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "اسم نكرة",
+      "kein / keine",
+      "Das ist kein Hund."
+     ],
+     [
+      "اسم بلا أداة",
+      "kein / keine",
+      "Ich habe keine Zeit."
+     ],
+     [
+      "صفة",
+      "nicht",
+      "Der Film ist nicht gut."
+     ],
+     [
+      "فعل",
+      "nicht",
+      "Er kommt nicht."
+     ],
+     [
+      "اسم معرّف",
+      "nicht",
+      "Das ist nicht der Lehrer."
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Der Mann ist Arzt.",
+      "ar": "الرجل طبيب."
+     },
+     {
+      "de": "Ist das eine Schule? Nein, das ist keine Schule.",
+      "ar": "هل هذه مدرسة؟ لا، هذه ليست مدرسة."
+     },
+     {
+      "de": "Die Wohnung ist nicht teuer.",
+      "ar": "الشقة ليست غالية."
+     },
+     {
+      "de": "Ich rauche nicht.",
+      "ar": "أنا لا أدخن."
+     },
+     {
+      "de": "Er hat keinen Bruder.",
+      "ar": "ليس لديه أخ."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "تظهر الصيغة keinen مع المذكر في حالة النصب، مثل: Er hat keinen Bruder. أما في الرفع فنقول: Das ist kein Bruder. وستدرس النصب في الوحدة 9."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "8.1",
+    "type": "choice",
+    "q": "ما الفاعل في الجملة: Das Kind spielt.",
+    "options": [
+     "spielt",
+     "Das Kind",
+     "لا يوجد فاعل"
+    ],
+    "answer": 1,
+    "sol_ar": "Das Kind هو من يقوم بالفعل."
+   },
+   {
+    "id": "8.2",
+    "type": "choice",
+    "q": "___ Katze schläft.",
+    "options": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "answer": 1,
+    "sol_ar": "Katze اسم مؤنث."
+   },
+   {
+    "id": "8.3",
+    "type": "match",
+    "prompt_ar": "صل الجملة بمعناها",
+    "pairs": [
+     [
+      "Er kommt nicht.",
+      "هو لا يأتي."
+     ],
+     [
+      "Das ist kein Haus.",
+      "هذا ليس بيتاً."
+     ],
+     [
+      "Ich habe keine Zeit.",
+      "ليس لدي وقت."
+     ],
+     [
+      "Das ist nicht gut.",
+      "هذا ليس جيداً."
+     ]
+    ]
+   },
+   {
+    "id": "8.4",
+    "type": "fill",
+    "q": "Ist das ein Hund? – Nein, das ist ___ Hund.",
+    "answers": [
+     "kein"
+    ],
+    "sol_ar": "Hund مذكر في حالة الرفع."
+   },
+   {
+    "id": "8.5",
+    "type": "fill",
+    "q": "Ist das eine Uhr? – Nein, das ist ___ Uhr.",
+    "answers": [
+     "keine"
+    ],
+    "sol_ar": "Uhr اسم مؤنث."
+   },
+   {
+    "id": "8.6",
+    "type": "fill",
+    "q": "Der Kaffee ist ___ heiß.",
+    "answers": [
+     "nicht"
+    ],
+    "sol_ar": "ننفي الصفة بـ nicht."
+   },
+   {
+    "id": "8.7",
+    "type": "choice",
+    "q": "Das sind ___ Äpfel.",
+    "options": [
+     "kein",
+     "keine",
+     "nicht"
+    ],
+    "answer": 1,
+    "sol_ar": "مع الجمع النكرة نستخدم keine."
+   },
+   {
+    "id": "8.8",
+    "type": "choice",
+    "q": "Das ist ___ mein Auto.",
+    "options": [
+     "kein",
+     "keine",
+     "nicht"
+    ],
+    "answer": 2,
+    "sol_ar": "الاسم المسبوق بضمير ملكية معرّف، فننفيه بـ nicht."
+   },
+   {
+    "id": "8.9",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "arbeitet",
+     "Er",
+     "heute",
+     "nicht"
+    ],
+    "answer": "Er arbeitet heute nicht.",
+    "sol_ar": "يأتي nicht هنا في آخر الجملة."
+   },
+   {
+    "id": "8.10",
+    "type": "write",
+    "prompt_ar": "انفِ الجملة: Das ist ein Zug.",
+    "answer": "Das ist kein Zug.",
+    "accept": [
+     "das ist kein Zug."
+    ],
+    "sol_ar": "تتحول ein إلى kein."
+   },
+   {
+    "id": "8.11",
+    "type": "write",
+    "prompt_ar": "انفِ الجملة: Die Tasche ist neu.",
+    "answer": "Die Tasche ist nicht neu.",
+    "accept": [
+     "die Tasche ist nicht neu."
+    ],
+    "sol_ar": "نضع nicht قبل الصفة."
+   },
+   {
+    "id": "8.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Das ist Herr Klein. Er ist kein Arzt. Er ist Lehrer. Seine Wohnung ist nicht groß, aber sie ist schön. Herr Klein hat keine Katze. Er raucht nicht.",
+    "questions": [
+     {
+      "q_ar": "ما مهنة Herr Klein؟",
+      "answer": "معلم."
+     },
+     {
+      "q_ar": "هل شقته كبيرة؟",
+      "answer": "لا، ليست كبيرة لكنها جميلة."
+     },
+     {
+      "q_ar": "هل لديه قطة؟",
+      "answer": "لا."
+     }
+    ]
+   },
+   {
+    "id": "8.13",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل منفية عن نفسك، واستخدم nicht مرتين و kein أو keine مرتين.",
+    "sample": "Ich rauche nicht. Ich bin nicht verheiratet. Ich habe keine Katze. Ich bin kein Kind.",
+    "sol_ar": "ننفي الفعل والصفة بـ nicht، والاسم النكرة بـ kein أو keine."
+   }
+  ]
+ },
+ {
+  "unit": 9,
+  "title_ar": "حالة النصب وضمائر الملكية",
+  "title_de": "Akkusativ und Possessivartikel",
+  "intro_ar": "حالة النصب (Akkusativ) هي حالة المفعول به المباشر. ونسأل عنه بـ Wen للعاقل و Was لغير العاقل.\n\nلا تتغير في النصب إلا أدوات المذكر: der تصبح den، و ein تصبح einen، و kein تصبح keinen، و mein تصبح meinen. أما المؤنث والمحايد والجمع فتبقى كما هي.\n\nضمائر الملكية تأتي قبل الاسم، وتأخذ النهايات نفسها التي تأخذها kein.\n\nومن الأفعال التي تأخذ مفعولاً في النصب: haben, suchen, kaufen, brauchen, sehen, essen, trinken, möchten.\n\nقارن: Der Kuli ist rot. (رفع) و Ich brauche den Kuli. (نصب)",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "الأدوات في الرفع والنصب",
+    "head": [
+     "الجنس",
+     "الرفع",
+     "النصب"
+    ],
+    "rows": [
+     [
+      "مذكر",
+      "der / ein / mein",
+      "den / einen / meinen"
+     ],
+     [
+      "مؤنث",
+      "die / eine / meine",
+      "die / eine / meine"
+     ],
+     [
+      "محايد",
+      "das / ein / mein",
+      "das / ein / mein"
+     ],
+     [
+      "جمع",
+      "die / keine / meine",
+      "die / keine / meine"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "ضمائر الملكية وضمائر النصب",
+    "head": [
+     "ضمير الرفع",
+     "ضمير الملكية",
+     "ضمير النصب"
+    ],
+    "rows": [
+     [
+      "ich",
+      "mein",
+      "mich"
+     ],
+     [
+      "du",
+      "dein",
+      "dich"
+     ],
+     [
+      "er",
+      "sein",
+      "ihn"
+     ],
+     [
+      "sie (هي)",
+      "ihr",
+      "sie"
+     ],
+     [
+      "es",
+      "sein",
+      "es"
+     ],
+     [
+      "wir",
+      "unser",
+      "uns"
+     ],
+     [
+      "ihr",
+      "euer",
+      "euch"
+     ],
+     [
+      "sie (هم)",
+      "ihr",
+      "sie"
+     ],
+     [
+      "Sie",
+      "Ihr",
+      "Sie"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich suche meinen Schlüssel.",
+      "ar": "أبحث عن مفتاحي."
+     },
+     {
+      "de": "Sie trinkt einen Tee.",
+      "ar": "هي تشرب شاياً."
+     },
+     {
+      "de": "Brauchst du dein Handy?",
+      "ar": "هل تحتاج إلى هاتفك؟"
+     },
+     {
+      "de": "Wo ist Paul? Ich sehe ihn nicht.",
+      "ar": "أين باول؟ أنا لا أراه."
+     },
+     {
+      "de": "Eure Wohnung ist schön.",
+      "ar": "شقتكم جميلة."
+     },
+     {
+      "de": "Ich möchte einen Kaffee.",
+      "ar": "أريد قهوة."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "عند إضافة نهاية إلى euer يسقط حرف e الأوسط: eure, euren."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "9.1",
+    "type": "choice",
+    "q": "أي جنس تتغير أداته في حالة النصب المفرد؟",
+    "options": [
+     "المذكر",
+     "المؤنث",
+     "المحايد"
+    ],
+    "answer": 0,
+    "sol_ar": "يتغير المذكر فقط."
+   },
+   {
+    "id": "9.2",
+    "type": "match",
+    "prompt_ar": "صل الضمير بضمير الملكية",
+    "pairs": [
+     [
+      "ich",
+      "mein"
+     ],
+     [
+      "du",
+      "dein"
+     ],
+     [
+      "er",
+      "sein"
+     ],
+     [
+      "wir",
+      "unser"
+     ],
+     [
+      "ihr",
+      "euer"
+     ]
+    ]
+   },
+   {
+    "id": "9.3",
+    "type": "fill",
+    "q": "Ich brauche ___ Kuli. (أداة التعريف)",
+    "answers": [
+     "den"
+    ],
+    "sol_ar": "Kuli مذكر في حالة النصب."
+   },
+   {
+    "id": "9.4",
+    "type": "fill",
+    "q": "Er kauft ___ Tasche. (أداة التنكير)",
+    "answers": [
+     "eine"
+    ],
+    "sol_ar": "المؤنث لا يتغير في النصب."
+   },
+   {
+    "id": "9.5",
+    "type": "choice",
+    "q": "Wir essen ___ Apfel.",
+    "options": [
+     "ein",
+     "einen",
+     "eine"
+    ],
+    "answer": 1,
+    "sol_ar": "Apfel مذكر في النصب."
+   },
+   {
+    "id": "9.6",
+    "type": "fill",
+    "q": "Das ist Sara. Das ist ___ Bruder. (أخوها)",
+    "answers": [
+     "ihr"
+    ],
+    "sol_ar": "المالك مؤنث فنستخدم ihr، والاسم مذكر في الرفع."
+   },
+   {
+    "id": "9.7",
+    "type": "fill",
+    "q": "Omar sucht ___ Brille. (نظارته)",
+    "answers": [
+     "seine"
+    ],
+    "sol_ar": "المالك مذكر، والاسم Brille مؤنث."
+   },
+   {
+    "id": "9.8",
+    "type": "choice",
+    "q": "Der Tee ist gut. Ich trinke ___ gern.",
+    "options": [
+     "er",
+     "ihn",
+     "es"
+    ],
+    "answer": 1,
+    "sol_ar": "Tee مذكر، وضميره في النصب ihn."
+   },
+   {
+    "id": "9.9",
+    "type": "fill",
+    "q": "Ich rufe ___ morgen an. (سأتصل بكَ)",
+    "answers": [
+     "dich"
+    ],
+    "sol_ar": "ضمير النصب من du هو dich."
+   },
+   {
+    "id": "9.10",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "meinen",
+     "Ich",
+     "nicht",
+     "finde",
+     "Schlüssel"
+    ],
+    "answer": "Ich finde meinen Schlüssel nicht.",
+    "sol_ar": "يأتي nicht بعد المفعول المعرّف."
+   },
+   {
+    "id": "9.11",
+    "type": "write",
+    "prompt_ar": "استبدل المفعول بضمير: Ich sehe den Mann.",
+    "answer": "Ich sehe ihn.",
+    "accept": [
+     "ich sehe ihn."
+    ],
+    "sol_ar": "den Mann مذكر، فضميره ihn."
+   },
+   {
+    "id": "9.12",
+    "type": "write",
+    "prompt_ar": "ترجم إلى الألمانية: «ليس لدي قلم حبر جاف.» (استخدم Kuli)",
+    "answer": "Ich habe keinen Kuli.",
+    "accept": [
+     "ich habe keinen Kuli."
+    ],
+    "sol_ar": "مع المذكر في النصب نقول keinen."
+   },
+   {
+    "id": "9.13",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Heute kauft Maria ein. Sie braucht einen Rucksack, eine Flasche Wasser und ein Heft. Ihr Bruder Ben kommt mit. Er möchte einen Ball. Maria findet den Ball zu teuer und kauft ihn nicht.",
+    "questions": [
+     {
+      "q_ar": "ما الأشياء التي تحتاجها Maria؟",
+      "answer": "حقيبة ظهر وزجاجة ماء ودفتر."
+     },
+     {
+      "q_ar": "ماذا يريد Ben؟",
+      "answer": "كرة."
+     },
+     {
+      "q_ar": "لماذا لا تشتري Maria الكرة؟",
+      "answer": "لأنها تراها غالية جداً."
+     },
+     {
+      "q_ar": "على ماذا يعود الضمير ihn؟",
+      "answer": "على الكرة (den Ball)."
+     }
+    ]
+   },
+   {
+    "id": "9.14",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عما تحتاجه للمدرسة أو العمل، مستخدماً أفعال النصب وضمير ملكية واحداً على الأقل.",
+    "sample": "Ich brauche einen Stift und ein Heft. Ich suche meinen Rucksack. Ich habe kein Lineal. Ich kaufe eine Flasche Wasser.",
+    "sol_ar": "انتبه إلى einen و meinen مع المذكر."
+   }
+  ]
+ },
+ {
+  "unit": 10,
+  "title_ar": "الأسئلة",
+  "title_de": "Fragen",
+  "intro_ar": "في الألمانية نوعان أساسيان من الأسئلة.\n\nالأول أسئلة نعم أو لا (Ja/Nein-Fragen)، ويأتي فيها الفعل المصرَّف أولاً ثم الفاعل: Kommst du heute?\n\nالثاني الأسئلة بأداة استفهام (W-Fragen)، وتأتي فيها الأداة أولاً، ثم الفعل، ثم الفاعل: Wann kommst du?\n\nنميز بين ثلاث أدوات للمكان: wo (أين) للمكان الثابت، و woher (من أين) للمصدر، و wohin (إلى أين) للاتجاه.\n\nنجيب بـ Ja أو Nein. وإذا كان السؤال منفياً وأردنا الإثبات قلنا Doch.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "أدوات الاستفهام",
+    "head": [
+     "الأداة",
+     "المعنى",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "wer",
+      "من",
+      "Wer ist das?"
+     ],
+     [
+      "was",
+      "ماذا / ما",
+      "Was machst du?"
+     ],
+     [
+      "wo",
+      "أين",
+      "Wo bist du?"
+     ],
+     [
+      "woher",
+      "من أين",
+      "Woher kommt er?"
+     ],
+     [
+      "wohin",
+      "إلى أين",
+      "Wohin gehst du?"
+     ],
+     [
+      "wann",
+      "متى",
+      "Wann beginnt der Kurs?"
+     ],
+     [
+      "wie",
+      "كيف",
+      "Wie geht es dir?"
+     ],
+     [
+      "wie viel",
+      "كم (لغير المعدود)",
+      "Wie viel Geld hast du?"
+     ],
+     [
+      "wie viele",
+      "كم (للمعدود)",
+      "Wie viele Kinder haben Sie?"
+     ],
+     [
+      "warum",
+      "لماذا",
+      "Warum lernst du Deutsch?"
+     ],
+     [
+      "welcher / welche / welches",
+      "أيّ",
+      "Welcher Bus fährt zum Bahnhof?"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الأجوبة القصيرة",
+    "head": [
+     "السؤال",
+     "الجواب",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "Kommst du?",
+      "Ja.",
+      "نعم، سآتي."
+     ],
+     [
+      "Kommst du?",
+      "Nein.",
+      "لا، لن آتي."
+     ],
+     [
+      "Kommst du nicht?",
+      "Doch!",
+      "بلى، سآتي."
+     ],
+     [
+      "Kommst du nicht?",
+      "Nein.",
+      "لا، لن آتي."
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Wohnst du in Wien?",
+      "ar": "هل تسكن في فيينا؟"
+     },
+     {
+      "de": "Wann stehst du auf?",
+      "ar": "متى تستيقظ؟"
+     },
+     {
+      "de": "Wohin fahrt ihr im Sommer?",
+      "ar": "إلى أين تسافرون في الصيف؟"
+     },
+     {
+      "de": "Welche Farbe magst du?",
+      "ar": "أي لون تحب؟"
+     },
+     {
+      "de": "Hast du keinen Hunger? Doch!",
+      "ar": "ألست جائعاً؟ بلى!"
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "الكلمة wer تعني «من» وليست «أين»، والكلمة wo تعني «أين». انتبه إلى هذا الفرق."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "10.1",
+    "type": "choice",
+    "q": "___ ist das? – Das ist Frau Schulz.",
+    "options": [
+     "Wo",
+     "Wer",
+     "Wann"
+    ],
+    "answer": 1,
+    "sol_ar": "نسأل عن الشخص بـ wer."
+   },
+   {
+    "id": "10.2",
+    "type": "match",
+    "prompt_ar": "صل أداة الاستفهام بمعناها",
+    "pairs": [
+     [
+      "wann",
+      "متى"
+     ],
+     [
+      "warum",
+      "لماذا"
+     ],
+     [
+      "wohin",
+      "إلى أين"
+     ],
+     [
+      "woher",
+      "من أين"
+     ],
+     [
+      "wo",
+      "أين"
+     ]
+    ]
+   },
+   {
+    "id": "10.3",
+    "type": "fill",
+    "q": "___ wohnst du? – In Bonn.",
+    "answers": [
+     "Wo"
+    ],
+    "sol_ar": "السكن مكان ثابت."
+   },
+   {
+    "id": "10.4",
+    "type": "fill",
+    "q": "___ gehst du? – Ins Kino.",
+    "answers": [
+     "Wohin"
+    ],
+    "sol_ar": "السؤال عن الاتجاه."
+   },
+   {
+    "id": "10.5",
+    "type": "choice",
+    "q": "___ Brüder hast du?",
+    "options": [
+     "Wie viel",
+     "Wie viele",
+     "Wie"
+    ],
+    "answer": 1,
+    "sol_ar": "Brüder اسم معدود في الجمع."
+   },
+   {
+    "id": "10.6",
+    "type": "choice",
+    "q": "___ Buch liest du?",
+    "options": [
+     "Welcher",
+     "Welche",
+     "Welches"
+    ],
+    "answer": 2,
+    "sol_ar": "Buch اسم محايد."
+   },
+   {
+    "id": "10.7",
+    "type": "choice",
+    "q": "Trinkst du keinen Kaffee? – ___, sehr gern!",
+    "options": [
+     "Ja",
+     "Doch",
+     "Nein"
+    ],
+    "answer": 1,
+    "sol_ar": "نثبت بعد سؤال منفي بـ Doch."
+   },
+   {
+    "id": "10.8",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "der",
+     "beginnt",
+     "Wann",
+     "Film"
+    ],
+    "answer": "Wann beginnt der Film?",
+    "sol_ar": "الأداة، ثم الفعل، ثم الفاعل."
+   },
+   {
+    "id": "10.9",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "heute",
+     "er",
+     "Arbeitet"
+    ],
+    "answer": "Arbeitet er heute?",
+    "sol_ar": "في سؤال نعم أو لا يأتي الفعل أولاً."
+   },
+   {
+    "id": "10.10",
+    "type": "write",
+    "prompt_ar": "اسأل عن الجزء المتعلق ببلد الأصل (مع du): Ich komme aus Tunesien.",
+    "answer": "Woher kommst du?",
+    "accept": [
+     "Woher kommst du"
+    ],
+    "sol_ar": "نسأل عن المصدر بـ woher."
+   },
+   {
+    "id": "10.11",
+    "type": "write",
+    "prompt_ar": "حوّل الجملة إلى سؤال جوابه نعم أو لا: Du sprichst Englisch.",
+    "answer": "Sprichst du Englisch?",
+    "accept": [
+     "Sprichst du Englisch"
+    ],
+    "sol_ar": "نقدّم الفعل على الفاعل."
+   },
+   {
+    "id": "10.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ الحوار ثم أجب",
+    "text_de": "Anna: Wohin fährst du, Malik?\nMalik: Ich fahre nach Frankfurt.\nAnna: Warum?\nMalik: Mein Onkel wohnt dort.\nAnna: Wann kommst du zurück?\nMalik: Am Montag.\nAnna: Kommst du nicht zur Party?\nMalik: Doch, die Party ist am Dienstag!",
+    "questions": [
+     {
+      "q_ar": "إلى أين يسافر Malik؟",
+      "answer": "إلى فرانكفورت."
+     },
+     {
+      "q_ar": "لماذا يسافر؟",
+      "answer": "لأن عمه أو خاله يسكن هناك."
+     },
+     {
+      "q_ar": "متى يعود؟",
+      "answer": "يوم الإثنين."
+     },
+     {
+      "q_ar": "هل سيحضر الحفلة؟",
+      "answer": "نعم، فهي يوم الثلاثاء."
+     }
+    ]
+   },
+   {
+    "id": "10.13",
+    "type": "writing",
+    "prompt_ar": "اكتب خمسة أسئلة لزميل جديد، منها سؤال واحد على الأقل جوابه نعم أو لا.",
+    "sample": "Wie heißt du? Woher kommst du? Wo wohnst du? Was machst du gern? Spielst du Fußball?",
+    "sol_ar": "انتبه إلى موضع الفعل في نوعي السؤال."
+   }
+  ]
+ },
+ {
+  "unit": 11,
+  "title_ar": "الأفعال الناقصة",
+  "title_de": "Modalverben",
+  "intro_ar": "تعبّر الأفعال الناقصة عن القدرة أو الوجوب أو الرغبة أو الإذن. وهي: können (يستطيع)، müssen (يجب)، wollen (يريد)، möchten (يودّ)، dürfen (يُسمح له)، sollen (ينبغي، بطلب من شخص آخر).\n\nيتطابق تصريفها مع ich و er/sie/es، ولا تأخذ نهاية: ich kann, er kann.\n\nيأتي الفعل الناقص مصرَّفاً في الموقع الثاني، ويأتي الفعل الأصلي في صيغة المصدر في آخر الجملة، ويسمى هذا Verbklammer: Ich kann gut Deutsch sprechen.\n\nانتبه: nicht dürfen تعني المنع، أما nicht müssen فتعني أن الأمر غير ضروري.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "تصريف الأفعال الناقصة",
+    "head": [
+     "الضمير",
+     "können",
+     "müssen",
+     "wollen",
+     "möchten",
+     "dürfen",
+     "sollen"
+    ],
+    "rows": [
+     [
+      "ich",
+      "kann",
+      "muss",
+      "will",
+      "möchte",
+      "darf",
+      "soll"
+     ],
+     [
+      "du",
+      "kannst",
+      "musst",
+      "willst",
+      "möchtest",
+      "darfst",
+      "sollst"
+     ],
+     [
+      "er / sie / es",
+      "kann",
+      "muss",
+      "will",
+      "möchte",
+      "darf",
+      "soll"
+     ],
+     [
+      "wir",
+      "können",
+      "müssen",
+      "wollen",
+      "möchten",
+      "dürfen",
+      "sollen"
+     ],
+     [
+      "ihr",
+      "könnt",
+      "müsst",
+      "wollt",
+      "möchtet",
+      "dürft",
+      "sollt"
+     ],
+     [
+      "sie / Sie",
+      "können",
+      "müssen",
+      "wollen",
+      "möchten",
+      "dürfen",
+      "sollen"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Ich kann gut Deutsch sprechen.",
+      "ar": "أستطيع التحدث بالألمانية جيداً."
+     },
+     {
+      "de": "Ich muss heute arbeiten.",
+      "ar": "يجب أن أعمل اليوم."
+     },
+     {
+      "de": "Ich möchte einen Kaffee.",
+      "ar": "أود قهوة."
+     },
+     {
+      "de": "Er will Ingenieur werden.",
+      "ar": "يريد أن يصبح مهندساً."
+     },
+     {
+      "de": "Hier darf man nicht rauchen.",
+      "ar": "يُمنع التدخين هنا."
+     },
+     {
+      "de": "Der Arzt sagt, ich soll viel trinken.",
+      "ar": "يقول الطبيب إن علي أن أشرب كثيراً."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "يدل wollen على إرادة قوية، أما möchten فهو أكثر تهذيباً، ولذلك نستخدمه عند الطلب."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "11.1",
+    "type": "match",
+    "prompt_ar": "صل الفعل بمعناه",
+    "pairs": [
+     [
+      "können",
+      "يستطيع"
+     ],
+     [
+      "müssen",
+      "يجب عليه"
+     ],
+     [
+      "wollen",
+      "يريد"
+     ],
+     [
+      "dürfen",
+      "يُسمح له"
+     ],
+     [
+      "möchten",
+      "يودّ"
+     ]
+    ]
+   },
+   {
+    "id": "11.2",
+    "type": "choice",
+    "q": "Er ___ gut kochen.",
+    "options": [
+     "kann",
+     "kannt",
+     "kannst"
+    ],
+    "answer": 0,
+    "sol_ar": "لا نهاية للفعل الناقص مع er."
+   },
+   {
+    "id": "11.3",
+    "type": "choice",
+    "q": "Ich ___ bitte einen Tee. (طلب مهذب)",
+    "options": [
+     "muss",
+     "möchte",
+     "darf"
+    ],
+    "answer": 1,
+    "sol_ar": "möchte صيغة الطلب المهذب."
+   },
+   {
+    "id": "11.4",
+    "type": "fill",
+    "q": "Du ___ deine Hausaufgaben machen. (müssen)",
+    "answers": [
+     "musst"
+    ],
+    "sol_ar": "تصريف müssen مع du هو musst."
+   },
+   {
+    "id": "11.5",
+    "type": "fill",
+    "q": "Wir ___ am Wochenende Freunde besuchen. (wollen)",
+    "answers": [
+     "wollen"
+    ],
+    "sol_ar": "مع wir تأتي صيغة المصدر."
+   },
+   {
+    "id": "11.6",
+    "type": "fill",
+    "q": "___ ich hier parken? (dürfen)",
+    "answers": [
+     "Darf"
+    ],
+    "sol_ar": "نطلب الإذن بالفعل dürfen."
+   },
+   {
+    "id": "11.7",
+    "type": "choice",
+    "q": "Sonntag ist frei. Ich ___ nicht arbeiten.",
+    "options": [
+     "darf",
+     "muss",
+     "soll"
+    ],
+    "answer": 1,
+    "sol_ar": "nicht müssen تعني أن العمل غير ضروري."
+   },
+   {
+    "id": "11.8",
+    "type": "choice",
+    "q": "Ich kann heute nicht ___.",
+    "options": [
+     "komme",
+     "kommt",
+     "kommen"
+    ],
+    "answer": 2,
+    "sol_ar": "الفعل الأصلي في آخر الجملة بصيغة المصدر."
+   },
+   {
+    "id": "11.9",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات، وابدأ بكلمة Ich",
+    "words": [
+     "muss",
+     "Ich",
+     "aufstehen",
+     "früh"
+    ],
+    "answer": "Ich muss früh aufstehen.",
+    "sol_ar": "الفعل الأصلي في آخر الجملة."
+   },
+   {
+    "id": "11.10",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "du",
+     "schwimmen",
+     "Kannst"
+    ],
+    "answer": "Kannst du schwimmen?",
+    "sol_ar": "الفعل الناقص أولاً، والمصدر في الآخر."
+   },
+   {
+    "id": "11.11",
+    "type": "write",
+    "prompt_ar": "أضف الفعل können إلى الجملة: Sie spielt Klavier. (المقصود: هي)",
+    "answer": "Sie kann Klavier spielen.",
+    "accept": [
+     "sie kann Klavier spielen."
+    ],
+    "sol_ar": "نصرّف können وننقل spielen إلى الآخر."
+   },
+   {
+    "id": "11.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Samira möchte Ärztin werden. Sie muss viel lernen. Heute kann sie nicht ins Kino gehen, denn sie hat morgen eine Prüfung. Am Freitag will sie ihre Freunde treffen. Sie darf das Auto von ihrem Vater nehmen.",
+    "questions": [
+     {
+      "q_ar": "ماذا تود Samira أن تصبح؟",
+      "answer": "طبيبة."
+     },
+     {
+      "q_ar": "لماذا لا تستطيع الذهاب إلى السينما اليوم؟",
+      "answer": "لأن لديها امتحاناً غداً."
+     },
+     {
+      "q_ar": "ماذا تريد أن تفعل يوم الجمعة؟",
+      "answer": "أن تقابل أصدقاءها."
+     },
+     {
+      "q_ar": "ماذا يُسمح لها أن تأخذ؟",
+      "answer": "سيارة والدها."
+     }
+    ]
+   },
+   {
+    "id": "11.13",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عن نفسك مستخدماً أربعة أفعال ناقصة مختلفة.",
+    "sample": "Ich kann Arabisch sprechen. Ich muss am Montag arbeiten. Ich will gut Deutsch lernen. Ich möchte nach Berlin fahren.",
+    "sol_ar": "ضع المصدر في آخر كل جملة."
+   }
+  ]
+ },
+ {
+  "unit": 12,
+  "title_ar": "الأمر والأفعال المنفصلة",
+  "title_de": "Imperativ und trennbare Verben",
+  "intro_ar": "نستخدم صيغة الأمر (Imperativ) للطلب والتعليمات، وغالباً مع كلمة bitte للتهذيب.\n\nمع du نحذف الضمير والنهاية st: du kommst تصبح Komm! ومع ihr نحذف الضمير فقط: Kommt! ومع Sie يأتي الفعل أولاً ثم الضمير: Kommen Sie!\n\nالأفعال التي يتغير فيها e إلى i أو ie تحتفظ بالتغيير في الأمر مع du: Nimm! Lies! أما التغيير من a إلى ä فلا يظهر: Fahr! Schlaf!\n\nالأفعال المنفصلة تتكون من سابقة وفعل، مثل: auf + stehen. وعند التصريف في المضارع أو الأمر تنفصل السابقة وتأتي في آخر الجملة: Ich stehe um sieben Uhr auf. وبعد الفعل الناقص لا تنفصل: Ich muss früh aufstehen.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "صيغ الأمر",
+    "head": [
+     "المصدر",
+     "du",
+     "ihr",
+     "Sie"
+    ],
+    "rows": [
+     [
+      "kommen",
+      "Komm!",
+      "Kommt!",
+      "Kommen Sie!"
+     ],
+     [
+      "arbeiten",
+      "Arbeite!",
+      "Arbeitet!",
+      "Arbeiten Sie!"
+     ],
+     [
+      "nehmen",
+      "Nimm!",
+      "Nehmt!",
+      "Nehmen Sie!"
+     ],
+     [
+      "geben",
+      "Gib!",
+      "Gebt!",
+      "Geben Sie!"
+     ],
+     [
+      "sprechen",
+      "Sprich!",
+      "Sprecht!",
+      "Sprechen Sie!"
+     ],
+     [
+      "lesen",
+      "Lies!",
+      "Lest!",
+      "Lesen Sie!"
+     ],
+     [
+      "sein",
+      "Sei!",
+      "Seid!",
+      "Seien Sie!"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "أفعال منفصلة شائعة",
+    "head": [
+     "الفعل",
+     "المعنى",
+     "مثال"
+    ],
+    "rows": [
+     [
+      "aufstehen",
+      "يستيقظ وينهض",
+      "Er steht früh auf."
+     ],
+     [
+      "einkaufen",
+      "يتسوق",
+      "Wir kaufen heute ein."
+     ],
+     [
+      "anfangen",
+      "يبدأ",
+      "Der Kurs fängt jetzt an."
+     ],
+     [
+      "fernsehen",
+      "يشاهد التلفاز",
+      "Sie sieht am Abend fern."
+     ],
+     [
+      "mitkommen",
+      "يأتي مع",
+      "Kommst du mit?"
+     ],
+     [
+      "zumachen",
+      "يغلق",
+      "Ich mache die Tür zu."
+     ],
+     [
+      "aufmachen",
+      "يفتح",
+      "Er macht das Fenster auf."
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Mach bitte das Fenster zu!",
+      "ar": "أغلق الشباك من فضلك!"
+     },
+     {
+      "de": "Kommt bitte mit!",
+      "ar": "تعالوا معنا من فضلكم!"
+     },
+     {
+      "de": "Stehen Sie bitte auf!",
+      "ar": "قفوا من فضلكم!"
+     },
+     {
+      "de": "Komm nicht zu spät!",
+      "ar": "لا تأتِ متأخراً!"
+     },
+     {
+      "de": "Sieh nicht so viel fern!",
+      "ar": "لا تشاهد التلفاز كثيراً!"
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "في النفي نضع nicht بعد الفعل، وقبل السابقة المنفصلة: Mach die Tür nicht zu!"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "12.1",
+    "type": "choice",
+    "q": "ما صيغة الأمر من kommen مع du؟",
+    "options": [
+     "Kommst!",
+     "Komm!",
+     "Kommt!"
+    ],
+    "answer": 1,
+    "sol_ar": "نحذف الضمير والنهاية st."
+   },
+   {
+    "id": "12.2",
+    "type": "match",
+    "prompt_ar": "صل الفعل بمعناه",
+    "pairs": [
+     [
+      "aufstehen",
+      "ينهض"
+     ],
+     [
+      "einkaufen",
+      "يتسوق"
+     ],
+     [
+      "anfangen",
+      "يبدأ"
+     ],
+     [
+      "fernsehen",
+      "يشاهد التلفاز"
+     ],
+     [
+      "zumachen",
+      "يغلق"
+     ]
+    ]
+   },
+   {
+    "id": "12.3",
+    "type": "choice",
+    "q": "___ das Buch! (du، lesen)",
+    "options": [
+     "Les",
+     "Lese",
+     "Lies"
+    ],
+    "answer": 2,
+    "sol_ar": "يبقى التغيير إلى ie في الأمر."
+   },
+   {
+    "id": "12.4",
+    "type": "fill",
+    "q": "___ bitte lauter! (du، sprechen)",
+    "answers": [
+     "Sprich"
+    ],
+    "sol_ar": "يتحول e إلى i."
+   },
+   {
+    "id": "12.5",
+    "type": "fill",
+    "q": "Kinder, ___ bitte leise! (sein)",
+    "answers": [
+     "seid"
+    ],
+    "sol_ar": "أمر sein مع ihr هو seid."
+   },
+   {
+    "id": "12.6",
+    "type": "fill",
+    "q": "Ich stehe um sechs Uhr ___. (aufstehen)",
+    "answers": [
+     "auf"
+    ],
+    "sol_ar": "السابقة في آخر الجملة."
+   },
+   {
+    "id": "12.7",
+    "type": "fill",
+    "q": "Der Film ___ um acht Uhr an. (anfangen)",
+    "answers": [
+     "fängt"
+    ],
+    "sol_ar": "يتحول a إلى ä مع المفرد الغائب."
+   },
+   {
+    "id": "12.8",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات",
+    "words": [
+     "am",
+     "ein",
+     "Wir",
+     "Samstag",
+     "kaufen"
+    ],
+    "answer": "Wir kaufen am Samstag ein.",
+    "sol_ar": "الفعل ثانياً والسابقة أخيراً."
+   },
+   {
+    "id": "12.9",
+    "type": "write",
+    "prompt_ar": "اطلب من شخص تخاطبه بـ Sie أن يأخذ مكاناً (Platz nehmen) مع كلمة bitte.",
+    "answer": "Nehmen Sie bitte Platz!",
+    "accept": [
+     "Bitte nehmen Sie Platz!",
+     "Nehmen Sie Platz, bitte!"
+    ],
+    "sol_ar": "الفعل أولاً ثم Sie."
+   },
+   {
+    "id": "12.10",
+    "type": "write",
+    "prompt_ar": "حوّل إلى الأمر مع du: Du machst die Tür auf.",
+    "answer": "Mach die Tür auf!",
+    "accept": [
+     "Mache die Tür auf!"
+    ],
+    "sol_ar": "نحذف du والنهاية، وتبقى auf في الآخر."
+   },
+   {
+    "id": "12.11",
+    "type": "write",
+    "prompt_ar": "انفِ الأمر: Geh allein!",
+    "answer": "Geh nicht allein!",
+    "accept": [
+     "Gehe nicht allein!"
+    ],
+    "sol_ar": "نضع nicht قبل allein."
+   },
+   {
+    "id": "12.12",
+    "type": "reading",
+    "prompt_ar": "اقرأ الرسالة ثم أجب",
+    "text_de": "Liebe Hana, ich komme heute spät nach Hause. Bitte kauf ein! Nimm Geld aus der Küche. Mach am Abend die Fenster zu. Sieh nicht zu lange fern und steh morgen früh auf! Deine Mama",
+    "questions": [
+     {
+      "q_ar": "متى ستعود الأم؟",
+      "answer": "متأخرة اليوم."
+     },
+     {
+      "q_ar": "من أين تأخذ Hana المال؟",
+      "answer": "من المطبخ."
+     },
+     {
+      "q_ar": "ماذا يجب أن تفعل في المساء؟",
+      "answer": "أن تغلق الشبابيك."
+     },
+     {
+      "q_ar": "استخرج ثلاثة أفعال منفصلة.",
+      "answer": "einkaufen, zumachen, fernsehen, aufstehen (يكفي ثلاثة منها)."
+     }
+    ]
+   },
+   {
+    "id": "12.13",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع تعليمات لزميلك في السكن، منها تعليمة منفية وفعلان منفصلان.",
+    "sample": "Steh bitte früh auf! Kauf heute ein! Mach die Tür zu! Hör nicht so laut Musik!",
+    "sol_ar": "السابقة المنفصلة في آخر الجملة."
+   }
+  ]
+ },
+ {
+  "unit": 13,
+  "title_ar": "الوقت والأيام والشهور",
+  "title_de": "Uhrzeit, Tage, Monate",
+  "intro_ar": "نسأل عن الساعة: Wie spät ist es? أو Wie viel Uhr ist es? ونسأل عن موعد الحدث: Wann? أو Um wie viel Uhr?\n\nفي الصيغة الرسمية نذكر الساعة ثم الدقائق، بنظام 24 ساعة: 19.30 = neunzehn Uhr dreißig.\n\nفي الصيغة غير الرسمية نستخدم nach (بعد) و vor (قبل) و Viertel (ربع) و halb (نصف). وانتبه: halb acht تعني السابعة والنصف، أي نصف الطريق إلى الثامنة.\n\nنستخدم um مع الساعة، و am مع الأيام والتواريخ وأجزاء النهار، و im مع الشهور والفصول. ونقول استثناءً: in der Nacht.",
+  "blocks": [
+   {
+    "type": "table",
+    "caption_ar": "الساعة",
+    "head": [
+     "الوقت",
+     "غير رسمي",
+     "رسمي"
+    ],
+    "rows": [
+     [
+      "07.00",
+      "sieben Uhr",
+      "sieben Uhr"
+     ],
+     [
+      "07.15",
+      "Viertel nach sieben",
+      "sieben Uhr fünfzehn"
+     ],
+     [
+      "07.30",
+      "halb acht",
+      "sieben Uhr dreißig"
+     ],
+     [
+      "07.45",
+      "Viertel vor acht",
+      "sieben Uhr fünfundvierzig"
+     ],
+     [
+      "19.10",
+      "zehn nach sieben",
+      "neunzehn Uhr zehn"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "أيام الأسبوع",
+    "head": [
+     "اليوم",
+     "المعنى"
+    ],
+    "rows": [
+     [
+      "Montag",
+      "الإثنين"
+     ],
+     [
+      "Dienstag",
+      "الثلاثاء"
+     ],
+     [
+      "Mittwoch",
+      "الأربعاء"
+     ],
+     [
+      "Donnerstag",
+      "الخميس"
+     ],
+     [
+      "Freitag",
+      "الجمعة"
+     ],
+     [
+      "Samstag",
+      "السبت"
+     ],
+     [
+      "Sonntag",
+      "الأحد"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "caption_ar": "الفصول والشهور",
+    "head": [
+     "الفصل",
+     "الشهور"
+    ],
+    "rows": [
+     [
+      "der Frühling (الربيع)",
+      "März, April, Mai"
+     ],
+     [
+      "der Sommer (الصيف)",
+      "Juni, Juli, August"
+     ],
+     [
+      "der Herbst (الخريف)",
+      "September, Oktober, November"
+     ],
+     [
+      "der Winter (الشتاء)",
+      "Dezember, Januar, Februar"
+     ]
+    ]
+   },
+   {
+    "type": "examples",
+    "caption_ar": "أمثلة",
+    "items": [
+     {
+      "de": "Es ist Viertel nach sieben.",
+      "ar": "الساعة السابعة والربع."
+     },
+     {
+      "de": "Der Kurs beginnt um neun Uhr.",
+      "ar": "تبدأ الدورة الساعة التاسعة."
+     },
+     {
+      "de": "Welcher Tag ist heute? Heute ist Donnerstag.",
+      "ar": "ما اليوم؟ اليوم الخميس."
+     },
+     {
+      "de": "Ich habe im Januar Geburtstag.",
+      "ar": "عيد ميلادي في كانون الثاني (يناير)."
+     },
+     {
+      "de": "Am ersten Mai arbeiten wir nicht.",
+      "ar": "في الأول من أيار (مايو) لا نعمل."
+     }
+    ]
+   },
+   {
+    "type": "note",
+    "text_ar": "كلمات الوقت: vorgestern (أول أمس)، gestern (أمس)، heute (اليوم)، morgen (غداً)، übermorgen (بعد غد). ولا نضع قبلها am أو um."
+   }
+  ],
+  "exercises": [
+   {
+    "id": "13.1",
+    "type": "choice",
+    "q": "ما اليوم الذي يأتي بعد Montag؟",
+    "options": [
+     "Donnerstag",
+     "Dienstag",
+     "Sonntag"
+    ],
+    "answer": 1,
+    "sol_ar": "بعد الإثنين يأتي الثلاثاء."
+   },
+   {
+    "id": "13.2",
+    "type": "match",
+    "prompt_ar": "صل كلمة الوقت بمعناها",
+    "pairs": [
+     [
+      "gestern",
+      "أمس"
+     ],
+     [
+      "heute",
+      "اليوم"
+     ],
+     [
+      "morgen",
+      "غداً"
+     ],
+     [
+      "vorgestern",
+      "أول أمس"
+     ],
+     [
+      "übermorgen",
+      "بعد غد"
+     ]
+    ]
+   },
+   {
+    "id": "13.3",
+    "type": "choice",
+    "q": "الساعة 09.30 بالصيغة غير الرسمية:",
+    "options": [
+     "halb neun",
+     "halb zehn",
+     "Viertel vor zehn"
+    ],
+    "answer": 1,
+    "sol_ar": "halb zehn تعني التاسعة والنصف."
+   },
+   {
+    "id": "13.4",
+    "type": "fill",
+    "q": "Der Film beginnt ___ acht Uhr.",
+    "answers": [
+     "um"
+    ],
+    "sol_ar": "مع الساعة نستخدم um."
+   },
+   {
+    "id": "13.5",
+    "type": "fill",
+    "q": "___ Freitag habe ich frei.",
+    "answers": [
+     "Am"
+    ],
+    "sol_ar": "مع الأيام نستخدم am."
+   },
+   {
+    "id": "13.6",
+    "type": "fill",
+    "q": "___ Sommer fahren wir nach Spanien.",
+    "answers": [
+     "Im"
+    ],
+    "sol_ar": "مع الفصول نستخدم im."
+   },
+   {
+    "id": "13.7",
+    "type": "choice",
+    "q": "Es ist Viertel vor drei. الساعة هي:",
+    "options": [
+     "02.45",
+     "03.15",
+     "03.45"
+    ],
+    "answer": 0,
+    "sol_ar": "ربع قبل الثالثة."
+   },
+   {
+    "id": "13.8",
+    "type": "order",
+    "prompt_ar": "رتّب الكلمات لتكوّن سؤالاً",
+    "words": [
+     "ist",
+     "spät",
+     "Wie",
+     "es"
+    ],
+    "answer": "Wie spät ist es?",
+    "sol_ar": "سؤال شائع عن الساعة."
+   },
+   {
+    "id": "13.9",
+    "type": "write",
+    "prompt_ar": "اكتب الساعة 18.20 بالصيغة الرسمية: Es ist ...",
+    "answer": "Es ist achtzehn Uhr zwanzig.",
+    "accept": [
+     "achtzehn Uhr zwanzig"
+    ],
+    "sol_ar": "الساعة ثم Uhr ثم الدقائق."
+   },
+   {
+    "id": "13.10",
+    "type": "write",
+    "prompt_ar": "ترجم إلى الألمانية: «غداً يوم السبت.»",
+    "answer": "Morgen ist Samstag.",
+    "accept": [
+     "Morgen ist Sonnabend."
+    ],
+    "sol_ar": "يأتي الفعل ist في الموقع الثاني."
+   },
+   {
+    "id": "13.11",
+    "type": "reading",
+    "prompt_ar": "اقرأ النص ثم أجب",
+    "text_de": "Felix steht am Montag um halb sieben auf. Um acht Uhr beginnt die Arbeit. Am Mittwoch hat er von sechs bis acht Uhr am Abend einen Deutschkurs. Im August hat er Urlaub. Sein Geburtstag ist am dritten September.",
+    "questions": [
+     {
+      "q_ar": "في أي ساعة يستيقظ يوم الإثنين؟",
+      "answer": "الساعة 6.30."
+     },
+     {
+      "q_ar": "متى دورة الألمانية؟",
+      "answer": "يوم الأربعاء من السادسة إلى الثامنة مساءً."
+     },
+     {
+      "q_ar": "متى إجازته؟",
+      "answer": "في آب (أغسطس)."
+     },
+     {
+      "q_ar": "متى عيد ميلاده؟",
+      "answer": "في الثالث من أيلول (سبتمبر)."
+     }
+    ]
+   },
+   {
+    "id": "13.12",
+    "type": "writing",
+    "prompt_ar": "اكتب أربع جمل عن أسبوعك، واذكر ساعة ويوماً وشهراً.",
+    "sample": "Ich stehe um sieben Uhr auf. Am Montag arbeite ich. Am Freitag treffe ich Freunde. Im Juli habe ich Urlaub.",
+    "sol_ar": "استخدم um للساعة، و am لليوم، و im للشهر."
+   }
+  ]
+ }
+]
